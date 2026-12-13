@@ -2,6 +2,19 @@ import type { Content } from "./en";
 
 const de: Content = {
   games: {
+    "record-of-lodoss-war": {
+      "status": "Playable · Completable",
+      "headline": "Nach der Audiokorrektur startet das Spiel mit Vulkan bis ins Labyrinth",
+      "summary": "PPSA05347 v01.000.001 · Zwischen zwei Audiopuffern kann der wartende Spielthread den Mutex übernehmen. Verschachtelte Sperren bleiben bis zur letzten Freigabe bestehen.",
+      "strengths": [
+        "Titelbildschirm, Spielstart und Bewegung von Deedlit im ersten Gebiet wurden geprüft."
+      ],
+      "limits": [
+        "Laut Projektleiter lässt sich das Spiel abschließen. Der Test mit der Entwicklungsversion nach 0.3.7 umfasste das erste Gebiet."
+      ],
+      "performance": "Erstes Vulkan-Bild · 1,46–1,92 s · 8/8 · Windows · RTX 3070 Ti · 1080p · Vulkan",
+      "imageAlt": "Deedlit im ersten Gebiet mit Lebensleiste und Minikarte"
+    },
     "severed-steel": {
       "status": "Playable · Completable",
       "headline": "Fast doppelte Bildrate im Sprungtutorial mit Vulkan",
@@ -693,6 +706,11 @@ const de: Content = {
       "title": "Steuerung bestätigt: Grafikfixes und zwei neue Aufnahmen",
       "summary": "RG16F-DCC-Löschwerte und korrigierte Cache-Zuständigkeit erhalten vorbereitete Texturen. Der Betreuer meldet korrigierte Grafik nach dem Neustart. Das neue Intro erreicht 8,87 FPS über 266 Frames in 30 Sekunden; die früheren 6,97 FPS stammen aus einer anderen Spielszene. Native GPU-Prüfungen und 64 Überschreibkonfigurationen bestehen. Die geprüften Intro-Frames melden keine Fehler oder unaufgelösten Ressourcen; die erneute Prüfung der Absturzstelle steht aus. Eine spätere Aufnahme der Zwischensequenz zeigt weiterhin fleckige Oberflächen und Farbartefakte; die Grafik ist noch nicht vollständig korrigiert.",
       "imageAlt": "ASTRO BOT-Weltraumintro mit Planet und Asteroiden nach den Grafikfixes"
+    },
+    "record-of-lodoss-war-vulkan-20261213": {
+      "title": "Nach der Audiokorrektur startet das Spiel mit Vulkan bis ins Labyrinth",
+      "summary": "Titelbildschirm, Spielstart und Bewegung von Deedlit im ersten Gebiet wurden geprüft. Erstes Vulkan-Bild · 1,46–1,92 s · 8/8. Laut Projektleiter lässt sich das Spiel abschließen. Der Test mit der Entwicklungsversion nach 0.3.7 umfasste das erste Gebiet.",
+      "imageAlt": "Deedlit im ersten Gebiet mit Lebensleiste und Minikarte"
     },
     "severed-steel-vulkan-20261213": {
       "title": "Fast doppelte Bildrate im Sprungtutorial mit Vulkan",

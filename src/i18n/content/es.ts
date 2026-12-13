@@ -2,6 +2,19 @@ import type { Content } from "./en";
 
 const es: Content = {
   games: {
+    "record-of-lodoss-war": {
+      "status": "Playable · Completable",
+      "headline": "El juego llega al laberinto con Vulkan tras corregir el inicio del audio",
+      "summary": "PPSA05347 v01.000.001 · Entre dos envíos de audio, el mezclador permite que el hilo del juego en espera adquiera el mutex. Los bloqueos anidados se mantienen hasta la última liberación.",
+      "strengths": [
+        "Se comprobaron la pantalla de título, el inicio de la partida y el movimiento de Deedlit en la primera zona."
+      ],
+      "limits": [
+        "Según el responsable del proyecto, el juego se puede completar. La prueba con la versión de desarrollo posterior a la 0.3.7 cubrió la primera zona."
+      ],
+      "performance": "Primer fotograma de Vulkan · 1,46–1,92 s · 8/8 · Windows · RTX 3070 Ti · 1080p · Vulkan",
+      "imageAlt": "Deedlit en la primera zona con la barra de vida y el minimapa"
+    },
     "severed-steel": {
       "status": "Playable · Completable",
       "headline": "La tasa de fotogramas casi se duplica en el tutorial de salto con Vulkan",
@@ -693,6 +706,11 @@ const es: Content = {
       "title": "Control confirmado, arreglos gráficos y dos capturas nuevas",
       "summary": "Los borrados RG16F DCC y el arreglo de propiedad del caché conservan las texturas preparadas. El responsable informa de gráficos corregidos tras reiniciar. La introducción alcanza 8,87 FPS en 266 fotogramas durante 30 segundos; los anteriores 6,97 FPS corresponden a otra escena. Pasan las pruebas GPU nativas y 64 configuraciones de sobrescritura. Los contadores de errores y recursos sin resolver están a cero en los fotogramas examinados; sigue pendiente revisar de nuevo el lugar del accidente. Una captura posterior de la cinemática aún muestra superficies con manchas y artefactos de color; los gráficos no están totalmente corregidos.",
       "imageAlt": "Introducción espacial de ASTRO BOT con planeta y asteroides tras los arreglos gráficos"
+    },
+    "record-of-lodoss-war-vulkan-20261213": {
+      "title": "El juego llega al laberinto con Vulkan tras corregir el inicio del audio",
+      "summary": "Se comprobaron la pantalla de título, el inicio de la partida y el movimiento de Deedlit en la primera zona. Primer fotograma de Vulkan · 1,46–1,92 s · 8/8. Según el responsable del proyecto, el juego se puede completar. La prueba con la versión de desarrollo posterior a la 0.3.7 cubrió la primera zona.",
+      "imageAlt": "Deedlit en la primera zona con la barra de vida y el minimapa"
     },
     "severed-steel-vulkan-20261213": {
       "title": "La tasa de fotogramas casi se duplica en el tutorial de salto con Vulkan",

@@ -28,6 +28,13 @@ export type CompatibilityEntry = {
 
 export const compatibility: CompatibilityEntry[] = [
   {
+    slug: "record-of-lodoss-war",
+    title: "Record of Lodoss War -Deedlit in Wonder Labyrinth-",
+    tier: "playable",
+    confirmedOn: "2026-12-13",
+    image: "/images/record-of-lodoss-war-vulkan-2026-12-13.jpg",
+  },
+  {
     slug: "severed-steel",
     title: "Severed Steel",
     tier: "playable",

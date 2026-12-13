@@ -29,6 +29,19 @@ export type Content = {
 
 const content: Content = {
   games: {
+    "record-of-lodoss-war": {
+      "status": "Playable · Completable",
+      "headline": "Vulkan now reaches Stage 1 after the audio startup fix",
+      "summary": "PPSA05347 v01.000.001 · The audio mixer now gives the waiting game thread a turn between audio buffers. The runner also keeps nested locks until the final unlock.",
+      "strengths": [
+        "Loaded Stage 1, ran in both directions, jumped and attacked with the sword."
+      ],
+      "limits": [
+        "The maintainer rates the game completable. Testing on the post-0.3.7 development build covered the opening area."
+      ],
+      "performance": "First Vulkan frame · 1.46–1.92 s · 8/8 · Windows · RTX 3070 Ti · 1080p · Vulkan",
+      "imageAlt": "Deedlit jumping beside the glowing save statue in Stage 1"
+    },
     "severed-steel": {
       "status": "Playable · Completable",
       "headline": "Vulkan frame rate nearly doubles in the jump tutorial",
@@ -719,6 +732,11 @@ const content: Content = {
       "title": "Character control confirmed; graphics fixes and two new captures",
       "summary": "RG16F DCC clears and a texture-cache ownership fix preserve prepared images. The maintainer reports corrected graphics after restart. The new cinematic averages 8.87 FPS over 266 frames in 30 seconds; the earlier 6.97 FPS gameplay sample is a different scene. Native GPU checks and 64 overwrite configurations pass. Sampled cinematic error and unresolved-resource counters are zero; the matching crash-site recheck remains pending. A later cinematic capture still shows patchy surfaces and color artifacts; the graphics are not fully corrected.",
       "imageAlt": "ASTRO BOT opening space scene with planet and asteroids after the graphics fixes"
+    },
+    "record-of-lodoss-war-vulkan-20261213": {
+      "title": "Vulkan now reaches Stage 1 after the audio startup fix",
+      "summary": "Loaded Stage 1, ran in both directions, jumped and attacked with the sword. First Vulkan frame · 1.46–1.92 s · 8/8. The maintainer rates the game completable. Testing on the post-0.3.7 development build covered the opening area.",
+      "imageAlt": "Deedlit jumping beside the glowing save statue in Stage 1"
     },
     "severed-steel-vulkan-20261213": {
       "title": "Vulkan frame rate nearly doubles in the jump tutorial",

@@ -2,6 +2,19 @@ import type { Content } from "./en";
 
 const fr: Content = {
   games: {
+    "record-of-lodoss-war": {
+      "status": "Playable · Completable",
+      "headline": "Le jeu atteint le labyrinthe sous Vulkan après le correctif audio",
+      "summary": "PPSA05347 v01.000.001 · Entre deux envois audio, le mixeur laisse le fil du jeu en attente prendre le verrou. Les verrous imbriqués restent actifs jusqu’à la dernière libération.",
+      "strengths": [
+        "L’écran titre, le lancement d’une partie et les déplacements de Deedlit dans la première zone ont été vérifiés."
+      ],
+      "limits": [
+        "Le responsable du projet juge le jeu jouable jusqu’à la fin. Le test de la version de développement postérieure à la 0.3.7 porte sur la première zone."
+      ],
+      "performance": "Première image Vulkan · 1,46–1,92 s · 8/8 · Windows · RTX 3070 Ti · 1080p · Vulkan",
+      "imageAlt": "Deedlit dans la première zone avec la barre de vie et la mini-carte"
+    },
     "severed-steel": {
       "status": "Playable · Completable",
       "headline": "La fréquence d’images double presque dans le tutoriel de saut sous Vulkan",
@@ -693,6 +706,11 @@ const fr: Content = {
       "title": "Contrôle confirmé, corrections graphiques et deux nouvelles captures",
       "summary": "Les effacements RG16F DCC et la correction de propriété du cache préservent les textures préparées. Le mainteneur signale des graphismes corrigés après redémarrage. L’introduction atteint 8,87 FPS sur 266 images en 30 secondes ; les anciens 6,97 FPS proviennent d’une autre scène jouable. Les tests GPU natifs et 64 configurations de réécriture réussissent. Aucun compteur d’erreur ou de ressource non résolue sur les images d’introduction examinées ; la nouvelle vérification du site du crash reste à faire. Une capture ultérieure de la cinématique montre encore des surfaces tachetées et des artefacts de couleur ; les graphismes ne sont pas entièrement corrigés.",
       "imageAlt": "Introduction spatiale d’ASTRO BOT avec planète et astéroïdes après les corrections"
+    },
+    "record-of-lodoss-war-vulkan-20261213": {
+      "title": "Le jeu atteint le labyrinthe sous Vulkan après le correctif audio",
+      "summary": "L’écran titre, le lancement d’une partie et les déplacements de Deedlit dans la première zone ont été vérifiés. Première image Vulkan · 1,46–1,92 s · 8/8. Le responsable du projet juge le jeu jouable jusqu’à la fin. Le test de la version de développement postérieure à la 0.3.7 porte sur la première zone.",
+      "imageAlt": "Deedlit dans la première zone avec la barre de vie et la mini-carte"
     },
     "severed-steel-vulkan-20261213": {
       "title": "La fréquence d’images double presque dans le tutoriel de saut sous Vulkan",

@@ -75,8 +75,8 @@ date — rather than from the build clock.
 
 ## Pages
 
-Each route exists once per locale: (9 pages + 32 technology articles + 33 title
-pages) × 12 languages = 888 prerendered pages.
+Each locale includes 9 general pages, 32 technology articles and 35 game
+pages. The site prerenders 912 pages across 12 languages.
 
 | Route | Contents |
 |---|---|
@@ -133,8 +133,8 @@ fail on stale figures.
 
 The 0.3.7 update verifies all seven GitHub asset digests and sizes. Fourteen
 November reports first appeared in the 0.3.7 tag. The Raiden IV release
-measurement belongs to 0.3.7, while the December 13 Severed Steel Vulkan
-benchmark uses a later development build.
+measurement belongs to 0.3.7. The Severed Steel Vulkan benchmark and the
+Record of Lodoss War startup test used later development builds.
 
 A run's `release` identifies the published version containing its reported
 changes. Keep `null` for work not yet included in any release; the site displays
@@ -195,7 +195,7 @@ npm run build      # production build
   per language and fit a result snippet (with a lower floor for Chinese and
   Japanese), and the JSON-LD serializes without nulls and claims no rating.
 - **`tests/compatibility-data.test.ts`** — pins the dataset to
-  `project-status.md`: the exact set of titles, which ten are confirmed
+  `project-status.md`: the exact set of titles, which fourteen are confirmed
   completable, Ghost of Yōtei graded `ingame` and never `playable`, every
   measured figure in the English source prose, and every referenced capture
   present in `public/`. Also checks the history: unique ids, real slugs, ISO

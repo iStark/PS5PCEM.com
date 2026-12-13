@@ -40,6 +40,15 @@ export type HistoryEntry = {
 
 export const history: HistoryEntry[] = [
   {
+    id: "record-of-lodoss-war-vulkan-20261213",
+    slug: "record-of-lodoss-war",
+    date: "2026-12-13",
+    recordedAt: "2026-12-13T19:52:41+03:00",
+    release: null,
+    graphicsApi: "vulkan",
+    image: "/images/record-of-lodoss-war-vulkan-2026-12-13.jpg",
+  },
+  {
     id: "severed-steel-vulkan-20261213",
     slug: "severed-steel",
     date: "2026-12-13",

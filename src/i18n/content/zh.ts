@@ -2,6 +2,19 @@ import type { Content } from "./en";
 
 const zh: Content = {
   games: {
+    "record-of-lodoss-war": {
+      "status": "Playable · Completable",
+      "headline": "修复音频启动问题后，使用 Vulkan 可以进入迷宫",
+      "summary": "PPSA05347 v01.000.001 · 混音器在两次提交音频缓冲区之间让等待中的游戏线程获得互斥锁。嵌套加锁时，直到最后一次解锁才会释放互斥锁。",
+      "strengths": [
+        "已验证标题画面、开始游戏以及在初始区域控制蒂德莉特移动。"
+      ],
+      "limits": [
+        "项目维护者将游戏评为可通关。本次使用 0.3.7 发布后的开发版测试了初始区域。"
+      ],
+      "performance": "Vulkan 首帧 · 1.46–1.92秒 · 8/8 · Windows · RTX 3070 Ti · 1080p · Vulkan",
+      "imageAlt": "初始区域中的蒂德莉特，画面上可见生命值条和小地图"
+    },
     "severed-steel": {
       "status": "Playable · Completable",
       "headline": "跳跃教程中的 Vulkan 帧率接近翻倍",
@@ -674,6 +687,11 @@ const zh: Content = {
       "title": "确认角色控制、修复画面并添加两张新截图",
       "summary": "RG16F DCC 清除和缓存所有权修复保护了已准备好的纹理。维护者反馈重启后画面已改善。新开场动画在30秒内呈现266帧，平均8.87 FPS；此前的6.97 FPS来自另一游戏场景。原生GPU测试和64种覆写配置均通过。所检查开场帧的错误和未解析资源计数均为零；同一坠落地点仍待复查。 后续过场截图仍有表面斑块和颜色异常，图形问题尚未完全修复。",
       "imageAlt": "画面修复后可见行星和小行星的 ASTRO BOT 太空开场"
+    },
+    "record-of-lodoss-war-vulkan-20261213": {
+      "title": "修复音频启动问题后，使用 Vulkan 可以进入迷宫",
+      "summary": "已验证标题画面、开始游戏以及在初始区域控制蒂德莉特移动。 Vulkan 首帧 · 1.46–1.92秒 · 8/8. 项目维护者将游戏评为可通关。本次使用 0.3.7 发布后的开发版测试了初始区域。",
+      "imageAlt": "初始区域中的蒂德莉特，画面上可见生命值条和小地图"
     },
     "severed-steel-vulkan-20261213": {
       "title": "跳跃教程中的 Vulkan 帧率接近翻倍",

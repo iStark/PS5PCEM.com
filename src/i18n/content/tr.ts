@@ -2,6 +2,19 @@ import type { Content } from "./en";
 
 const tr: Content = {
   games: {
+    "record-of-lodoss-war": {
+      "status": "Playable · Completable",
+      "headline": "Ses düzeltmesinden sonra Vulkan ile labirente girilebiliyor",
+      "summary": "PPSA05347 v01.000.001 · Ses mikseri iki tampon arasında bekleyen oyun iş parçacığının kilidi almasına izin veriyor. İç içe kilitler son kilit açılana kadar korunuyor.",
+      "strengths": [
+        "Başlık ekranı, oyunu başlatma ve ilk bölgede Deedlit’i hareket ettirme doğrulandı."
+      ],
+      "limits": [
+        "Proje sorumlusuna göre oyun tamamlanabiliyor. 0.3.7 sonrası geliştirme sürümünde ilk bölge test edildi."
+      ],
+      "performance": "İlk Vulkan karesi · 1,46–1,92 sn · 8/8 · Windows · RTX 3070 Ti · 1080p · Vulkan",
+      "imageAlt": "İlk bölgede Deedlit, sağlık çubuğu ve mini harita"
+    },
     "severed-steel": {
       "status": "Oynanabilir · Bitirilebilir",
       "headline": "Vulkan ile zıplama eğitiminde kare hızı neredeyse iki katına çıktı",
@@ -632,6 +645,11 @@ const tr: Content = {
       "title": "Kontrol doğrulandı, grafikler düzeltildi ve iki yeni görüntü eklendi",
       "summary": "RG16F DCC temizlemeleri ve önbellek sahipliği düzeltmesi hazırlanmış dokuları koruyor. Geliştirici yeniden başlatınca grafiklerin düzeldiğini bildirdi. Yeni giriş 30 saniyede 266 kareyle 8,87 FPS; önceki 6,97 FPS başka bir oyun sahnesinden. Yerel GPU testleri ve 64 üzerine yazma yapılandırması geçti. İncelenen giriş karelerinde hata ve çözülemeyen kaynak sayaçları sıfır; kaza sahnesinin yeniden kontrolü bekleniyor. Ara sahnenin daha sonraki bir karesinde lekeli yüzeyler ve renk bozulmaları hâlâ görülüyor; grafikler tamamen düzeltilmiş değil.",
       "imageAlt": "Grafik düzeltmelerinden sonra gezegen ve asteroitlerin görüldüğü ASTRO BOT uzay girişi"
+    },
+    "record-of-lodoss-war-vulkan-20261213": {
+      "title": "Ses düzeltmesinden sonra Vulkan ile labirente girilebiliyor",
+      "summary": "Başlık ekranı, oyunu başlatma ve ilk bölgede Deedlit’i hareket ettirme doğrulandı. İlk Vulkan karesi · 1,46–1,92 sn · 8/8. Proje sorumlusuna göre oyun tamamlanabiliyor. 0.3.7 sonrası geliştirme sürümünde ilk bölge test edildi.",
+      "imageAlt": "İlk bölgede Deedlit, sağlık çubuğu ve mini harita"
     },
     "severed-steel-vulkan-20261213": {
       "title": "Vulkan ile zıplama eğitiminde kare hızı neredeyse iki katına çıktı",

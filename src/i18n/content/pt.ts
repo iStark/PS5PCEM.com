@@ -2,6 +2,19 @@ import type { Content } from "./en";
 
 const pt: Content = {
   games: {
+    "record-of-lodoss-war": {
+      "status": "Playable · Completable",
+      "headline": "O jogo chega ao labirinto com Vulkan após a correção do áudio",
+      "summary": "PPSA05347 v01.000.001 · Entre os envios de áudio, o mixer permite que a thread do jogo em espera adquira o mutex. Os bloqueios aninhados permanecem ativos até a última liberação.",
+      "strengths": [
+        "Foram verificados a tela de título, o início da partida e o movimento de Deedlit na primeira área."
+      ],
+      "limits": [
+        "Segundo o responsável pelo projeto, é possível concluir o jogo. O teste com a versão de desenvolvimento posterior à 0.3.7 cobriu a primeira área."
+      ],
+      "performance": "Primeiro quadro do Vulkan · 1,46–1,92 s · 8/8 · Windows · RTX 3070 Ti · 1080p · Vulkan",
+      "imageAlt": "Deedlit na primeira área com a barra de vida e o minimapa"
+    },
     "severed-steel": {
       "status": "Playable · Completable",
       "headline": "A taxa de quadros quase dobrou no tutorial de salto com Vulkan",
@@ -693,6 +706,11 @@ const pt: Content = {
       "title": "Controle confirmado, correções gráficas e duas novas capturas",
       "summary": "As limpezas RG16F DCC e a correção de propriedade do cache preservam texturas preparadas. O mantenedor relata gráficos corrigidos após reiniciar. A introdução registra 8,87 FPS em 266 quadros durante 30 segundos; os 6,97 FPS anteriores são de outra cena. Passaram os testes GPU nativos e 64 configurações de sobrescrita. Os contadores de erros e recursos não resolvidos estão zerados nos quadros analisados; a nova verificação do local da queda está pendente. Uma captura posterior da cena ainda mostra superfícies manchadas e artefatos de cor; os gráficos não foram totalmente corrigidos.",
       "imageAlt": "Introdução espacial de ASTRO BOT com planeta e asteroides após as correções gráficas"
+    },
+    "record-of-lodoss-war-vulkan-20261213": {
+      "title": "O jogo chega ao labirinto com Vulkan após a correção do áudio",
+      "summary": "Foram verificados a tela de título, o início da partida e o movimento de Deedlit na primeira área. Primeiro quadro do Vulkan · 1,46–1,92 s · 8/8. Segundo o responsável pelo projeto, é possível concluir o jogo. O teste com a versão de desenvolvimento posterior à 0.3.7 cobriu a primeira área.",
+      "imageAlt": "Deedlit na primeira área com a barra de vida e o minimapa"
     },
     "severed-steel-vulkan-20261213": {
       "title": "A taxa de quadros quase dobrou no tutorial de salto com Vulkan",

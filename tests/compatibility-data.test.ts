@@ -26,6 +26,7 @@ describe("compatibility dataset", () => {
     expect(compatibility.map((entry) => entry.title).sort()).toEqual(
       [
         "ASTRO BOT",
+        "Record of Lodoss War -Deedlit in Wonder Labyrinth-",
         "Severed Steel",
         "Goat Simulator 3",
         "Minecraft Legends",
@@ -63,7 +64,7 @@ describe("compatibility dataset", () => {
     );
   });
 
-  it("reflects the thirteen titles graded playable by the maintainer", () => {
+  it("reflects the fourteen titles graded playable by the maintainer", () => {
     expect(
       compatibility
         .filter((entry) => entry.tier === "playable")
@@ -81,12 +82,13 @@ describe("compatibility dataset", () => {
         "Mighty Morphin Power Rangers: Rita's Rewind",
         "Raiden IV x Mikado Remix",
         "Quake II (2023)",
+        "Record of Lodoss War -Deedlit in Wonder Labyrinth-",
         "Severed Steel",
         "Terminator 2D: No Fate",
         "Subnautica: Below Zero",
       ].sort(),
     );
-    expect(countByTier().playable).toBe(13);
+    expect(countByTier().playable).toBe(14);
   });
 
   it("keeps in-game titles with severe defects short of playable", () => {
@@ -198,6 +200,7 @@ describe("test history", () => {
 
   it("attributes report changes to the release containing them", () => {
     for (const [id, release] of [
+      ["record-of-lodoss-war-vulkan-20261213", null],
       ["severed-steel-vulkan-20261213", null],
       ["raiden-iv-release-20261212", "v0.3.7"],
       ["bhh-startup", "v0.3.3"],
@@ -266,7 +269,7 @@ describe("test history", () => {
     ]) {
       expect(history.find((run) => run.id === id)?.release, id ?? "").toBe(release);
     }
-    expect(history.filter((run) => run.release === null)).toHaveLength(63);
+    expect(history.filter((run) => run.release === null)).toHaveLength(64);
   });
 
   it("references captures that exist in public/", () => {
