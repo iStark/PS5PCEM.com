@@ -3,19 +3,17 @@ import type { Content } from "./en";
 const zh: Content = {
   games: {
     "severed-steel": {
-      "status": "已进入游戏 · 图形缺陷 · 帧率较低",
-      "headline": "首个关卡的黑帧闪烁已修复",
-      "summary": "PPSA05106 v01.000.000：New Game 和 Continue 均可进入 Trash Compactor，显示 Escape the Crusher 目标。10 月 20–21 日的开发版测试需要在游戏的 ue4commandline.txt 中加入 -noraytracing；模拟器不会自动添加此参数。",
+      "status": "Playable · Completable",
+      "headline": "跳跃教程中的 Vulkan 帧率接近翻倍",
+      "summary": "PPSA05106 v01.000.000 · 选择 Continue 可进入跳跃教程。开发版会合并写入命令，并在图像内存未变化时跳过重复清除。",
       "strengths": [
-        "菜单界面不再被背景视频遮住。已验证难度选择、开场动画、首关重新加载及键盘移动。",
-        "GPU 曝光数据现在会在完成信号发出前写入 CPU 内存；用户确认闪烁已消失。同时修正了速度缓冲区清除、最终顶点位置裁剪和单层深度数组视图。"
+        "菜单界面不再被背景视频遮住。已验证难度选择、开场动画、首关重新加载及键盘移动。"
       ],
       "limits": [
-        "尚未验证全部图形是否正确。光线追踪仍未实现，仍需在本地添加 -noraytracing。首个候选构建曾发生内存分配失败；尚未达到 13 FPS。",
-        "输出磁盘已满也曾导致视频临时文件准备失败；删除旧的临时视频文件后，重试成功。音频质量、后续关卡、通关及长时间稳定性尚未验证。"
+        "测试仅覆盖一个固定视角的场景，使用了 -noraytracing 参数。相关改动于 0.3.7 发布后合入 main 分支。"
       ],
-      "performance": "最新静止场景测量：261 帧 / 30.0004 秒 = 8.70 FPS。RTX 3070 Ti、Vulkan、Speed、保留缓存，输出 1920×1080；内部目标最高 3264×1836。不能据此声称性能提升。开发构建；此次检查后已暂停运行测试。",
-      "imageAlt": "Severed Steel 的 Trash Compactor，曝光可见性修复后的任务与移动提示"
+      "performance": "平均帧率从 11.00 FPS 提升至 21.55 FPS。在一分钟的测试中，每五秒的平均帧率为 20.4 至 22.0 FPS。 Windows · Ryzen 7 7700 · RTX 3070 Ti · 1080p · Vulkan · 3264×1836",
+      "imageAlt": "Severed Steel 跳跃教程中攀爬墙上的蓝色发光条纹"
     },
     "astro-bot": {
       "status": "进入游戏 · 画面改善 · 帧率较低",
@@ -206,9 +204,9 @@ const zh: Content = {
       ],
       "limits": [
         "Playable · Completable 为项目维护者指定的评级。本次测试未验证完整通关或长时间运行稳定性。",
-        "背景音乐仍不正常：用户表示仅在死亡时听到音乐。尚未达到稳定60 FPS。"
+        "十月测试发现背景音乐异常。本次测试仅测量帧率。"
       ],
-      "performance": "39.75 FPS：1193帧用时30.013秒，逐秒区间为24.99–63.97 FPS。之后较复杂的战斗约为18–22 FPS。场景持续变化，并非受控的优化前后对比。RTX 3070 Ti，输出及观察到的内部目标均为1920×1080。本次计时版本尚未包含最后的寄存器快照优化。",
+      "performance": "在 Windows 上使用 RTX 3070 Ti，以 1080p 分辨率不限帧运行 Raiden IV 第 1-1 关，1,800 帧平均达到 127.56 FPS。最慢的连续 60 帧平均为 87.72 FPS，仍会低于 120 FPS。",
       "imageAlt": "Raiden IV 实机画面：玩家飞船、敌机编队、子弹和 HUD；分数14000"
     },
     "dead-cells": {
@@ -676,6 +674,15 @@ const zh: Content = {
       "title": "确认角色控制、修复画面并添加两张新截图",
       "summary": "RG16F DCC 清除和缓存所有权修复保护了已准备好的纹理。维护者反馈重启后画面已改善。新开场动画在30秒内呈现266帧，平均8.87 FPS；此前的6.97 FPS来自另一游戏场景。原生GPU测试和64种覆写配置均通过。所检查开场帧的错误和未解析资源计数均为零；同一坠落地点仍待复查。 后续过场截图仍有表面斑块和颜色异常，图形问题尚未完全修复。",
       "imageAlt": "画面修复后可见行星和小行星的 ASTRO BOT 太空开场"
+    },
+    "severed-steel-vulkan-20261213": {
+      "title": "跳跃教程中的 Vulkan 帧率接近翻倍",
+      "summary": "平均帧率从 11.00 FPS 提升至 21.55 FPS。在一分钟的测试中，每五秒的平均帧率为 20.4 至 22.0 FPS。 测试仅覆盖一个固定视角的场景，使用了 -noraytracing 参数。相关改动于 0.3.7 发布后合入 main 分支。",
+      "imageAlt": "Severed Steel 跳跃教程中攀爬墙上的蓝色发光条纹"
+    },
+    "raiden-iv-release-20261212": {
+      "title": "Raiden IV · Vulkan · 0.3.7",
+      "summary": "在 Windows 上使用 RTX 3070 Ti，以 1080p 分辨率不限帧运行 Raiden IV 第 1-1 关，1,800 帧平均达到 127.56 FPS。最慢的连续 60 帧平均为 87.72 FPS，仍会低于 120 FPS。"
     },
     "severed-steel-exposure-20261021": {
       "title": "首个关卡的黑帧闪烁已修复",

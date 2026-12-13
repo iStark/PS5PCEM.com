@@ -21,83 +21,81 @@ export type Release = {
   assets: ReleaseAsset[];
 };
 
-const TAG = "v0.3.6";
+const TAG = "v0.3.7";
 
 export const latestRelease: Release = {
-  "version": "0.3.6",
-  "tag": "v0.3.6",
-  "publishedAt": "2026-10-30T10:32:33Z",
+  "version": "0.3.7",
+  "tag": "v0.3.7",
+  "publishedAt": "2026-12-12T21:26:48Z",
   "prerelease": false,
-  "notesUrl": "https://github.com/iStark/PS5PCEM/blob/v0.3.6/docs/release-notes/v0.3.6.md",
-  "releaseUrl": "https://github.com/iStark/PS5PCEM/releases/tag/v0.3.6",
+  "notesUrl": "https://github.com/iStark/PS5PCEM/blob/v0.3.7/docs/release-notes/v0.3.7.md",
+  "releaseUrl": "https://github.com/iStark/PS5PCEM/releases/tag/v0.3.7",
   "assets": [
     {
       "label": "Windows portable ZIP",
-      "fileName": "PS5PCEM-0.3.6-windows-x64-portable.zip",
-      "size": 306065798,
-      "sha256": "194989ac77a3b76c60477b4c102784e9b840a31567b1591c96d3b4ccf0603ac6",
-      "url": "https://github.com/iStark/PS5PCEM/releases/download/v0.3.6/PS5PCEM-0.3.6-windows-x64-portable.zip",
+      "fileName": "PS5PCEM-0.3.7-windows-x64-portable.zip",
+      "size": 389565719,
+      "sha256": "019c30d18523596dec07b010e72f6a08e7f3456725a3f26b791c3b3d3bd2ef87",
+      "url": "https://github.com/iStark/PS5PCEM/releases/download/v0.3.7/PS5PCEM-0.3.7-windows-x64-portable.zip",
       "description": "Extract and run ps5pcem.exe. Settings and saves stay beside the application.",
       "primary": true
     },
     {
       "label": "Windows per-user installer",
-      "fileName": "PS5PCEM-0.3.6-windows-x64-setup.exe",
-      "size": 296414768,
-      "sha256": "b0bac9a84fbdc88d3aea495a41857664a26c2cc568bfcfc76238b3dfe98ad58e",
-      "url": "https://github.com/iStark/PS5PCEM/releases/download/v0.3.6/PS5PCEM-0.3.6-windows-x64-setup.exe",
+      "fileName": "PS5PCEM-0.3.7-windows-x64-setup.exe",
+      "size": 379649728,
+      "sha256": "2689fa4f53af03cbdfa7450379593770382fc3726578c3322df9a398e2cf5509",
+      "url": "https://github.com/iStark/PS5PCEM/releases/download/v0.3.7/PS5PCEM-0.3.7-windows-x64-setup.exe",
       "description": "Installs for the current Windows user. No administrator rights required."
     },
     {
       "label": "Linux DEB",
-      "fileName": "PS5PCEM-0.3.6-linux-x64.deb",
-      "size": 13050792,
-      "sha256": "53b368aa72ba7019bcf0c793cd60dd09f377996f289e25b526638ff97a8681b9",
-      "url": "https://github.com/iStark/PS5PCEM/releases/download/v0.3.6/PS5PCEM-0.3.6-linux-x64.deb",
+      "fileName": "PS5PCEM-0.3.7-linux-x64.deb",
+      "size": 13493260,
+      "sha256": "af9b493ab2a570c411b369fb0f633e2e2d0665eabed2addc92dafc3379484b8a",
+      "url": "https://github.com/iStark/PS5PCEM/releases/download/v0.3.7/PS5PCEM-0.3.7-linux-x64.deb",
       "description": "Native GTK 3 launcher, runner and extractor for Debian / Ubuntu."
     },
     {
       "label": "Linux RPM",
-      "fileName": "PS5PCEM-0.3.6-linux-x64.rpm",
-      "size": 11932245,
-      "sha256": "ae718718c381bde2fbae8e8e4a0390626ba40fe7c699043efd5c7b55e6e20567",
-      "url": "https://github.com/iStark/PS5PCEM/releases/download/v0.3.6/PS5PCEM-0.3.6-linux-x64.rpm",
+      "fileName": "PS5PCEM-0.3.7-linux-x64.rpm",
+      "size": 12225817,
+      "sha256": "f8278f7529494fcb6bbe5f57e6d2d8a17c95d5a50cea4c0dac9784f941919f31",
+      "url": "https://github.com/iStark/PS5PCEM/releases/download/v0.3.7/PS5PCEM-0.3.7-linux-x64.rpm",
       "description": "Native GTK 3 launcher, runner and extractor for Fedora and compatible distributions."
     },
     {
       "label": "Linux Pacman",
-      "fileName": "PS5PCEM-0.3.6-linux-x64.pacman",
-      "size": 15250705,
-      "sha256": "59a1eb176d9c656b019a23b8e6965d4801f7a4c25b5bfd2b80dc5fb05b17dad0",
-      "url": "https://github.com/iStark/PS5PCEM/releases/download/v0.3.6/PS5PCEM-0.3.6-linux-x64.pacman",
+      "fileName": "PS5PCEM-0.3.7-linux-x64.pacman",
+      "size": 15729336,
+      "sha256": "5237cc24d77d3e356f8c4577d7c7147200dcb6f0a42069a56123c85931d7a937",
+      "url": "https://github.com/iStark/PS5PCEM/releases/download/v0.3.7/PS5PCEM-0.3.7-linux-x64.pacman",
       "description": "Native GTK 3 launcher, runner and extractor for Arch Linux. Install with pacman -U."
     },
     {
       "label": "Linux AppImage",
-      "fileName": "PS5PCEM-0.3.6-linux-x64.AppImage",
-      "size": 16157176,
-      "sha256": "85351157f488e988ae2ef364dc70ba327910f8937cf339deef9d7168b7ded9cc",
-      "url": "https://github.com/iStark/PS5PCEM/releases/download/v0.3.6/PS5PCEM-0.3.6-linux-x64.AppImage",
+      "fileName": "PS5PCEM-0.3.7-linux-x64.AppImage",
+      "size": 16652792,
+      "sha256": "ecbfcc35eb970cdcf8cfc4e1850edf5fc465df2c3a6ed44b0e79367ded8c3352",
+      "url": "https://github.com/iStark/PS5PCEM/releases/download/v0.3.7/PS5PCEM-0.3.7-linux-x64.AppImage",
       "description": "Executable Linux image. Requires system GTK 3, X11, PulseAudio and Vulkan libraries."
     },
     {
       "label": "SHA-256 checksums",
       "fileName": "SHA256SUMS.txt",
       "size": 597,
-      "sha256": "587fcf87c4f28a6b09a8cf8de14655a900e71979508eecab3dcd97d6a59891b1",
-      "url": "https://github.com/iStark/PS5PCEM/releases/download/v0.3.6/SHA256SUMS.txt",
+      "sha256": "9e00e99a0ec397c45af3e33e1e212e3c622c30c6b1e086946799cbae760225a4",
+      "url": "https://github.com/iStark/PS5PCEM/releases/download/v0.3.7/SHA256SUMS.txt",
       "description": "SHA-256 hashes for all six Windows and Linux packages."
     }
   ]
 };
 
 export const releaseHighlights = [
-  "Experimental native DirectX 12 on Windows, selectable alongside the default Vulkan backend; indexed draws, textures, depth/stencil, MRT and rendering caches.",
-  "Vulkan graphics corrections for ASTRO BOT, Severed Steel and Super Woden GP, plus shared performance work and the Raiden IV fast path.",
-  "KeyWe save-slot creation, Jets first-run saves, Oxide Room 104 loading and additional kernel, audio and runtime imports.",
-  "PKG and ZAR extraction, twelve launcher languages, FPS limits and Windows motion input.",
-  "Dated screenshots and per-backend test reports distinguish verified gameplay from unresolved title-specific issues.",
-  "Signed, timestamped Windows ZIP and installer, plus Linux DEB, RPM, Pacman and AppImage packages. Linux uses Vulkan; Windows FPS results are not Linux benchmarks."
+  "A green check marks games with Vulkan cache data. Both launchers can now extract FFPFSC archives, and Linux supports generic gamepads through evdev.",
+  "Max Payne gets past the gray loading screen. Vulkan fixes improve ASTRO BOT and OXIDE Room 104. The experimental Windows DirectX 12 renderer handles more startup and menu scenes.",
+  "Raiden IV averaged 127.56 FPS over 1,800 frames of Stage 1-1 in one uncapped Windows run at 1080p on an RTX 3070 Ti. The slowest 60 frames averaged 87.72 FPS, so it still dips below 120 FPS.",
+  "Windows x64 packages are signed and timestamped. Linux x64 packages include DEB, RPM, Pacman and AppImage."
 ] as const;
 
 export const releaseHistory: {
@@ -107,10 +105,16 @@ export const releaseHistory: {
   url: string;
 }[] = [
   {
-    version: "0.3.6",
+    version: latestRelease.version,
     tag: TAG,
     publishedAt: latestRelease.publishedAt,
     url: latestRelease.releaseUrl,
+  },
+  {
+    version: "0.3.6",
+    tag: "v0.3.6",
+    publishedAt: "2026-10-30T10:32:33Z",
+    url: "https://github.com/iStark/PS5PCEM/releases/tag/v0.3.6",
   },
   {
     version: "0.3.5",

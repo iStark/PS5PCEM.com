@@ -161,7 +161,7 @@ const en = {
     launcherEyebrow: "Launcher",
     launcherHeading: "One launcher, twelve languages",
     launcherLead:
-      "Release {version} includes all {count} languages, a {capacity}-game library, PKG/ZAR extraction, FPS limits and renderer selection. Vulkan is the default; DirectX 12 is experimental and Windows-only.",
+      "Release {version} includes all {count} languages, a {capacity}-game library, PKG/ZAR/FFPFSC extraction, FPS limits and renderer selection. Vulkan is the default; DirectX 12 is experimental and Windows-only.",
     launcherCta: "About the launcher",
     languagesCta: "Supported languages",
     launcherImageAlt: "PS5PCEM launcher settings page with twelve language cards",
@@ -230,9 +230,9 @@ const en = {
 
   download: {
     changesHeading: "Changes in {version}",
-    changesLauncher: "Native DirectX 12 on Windows, PKG/ZAR extraction, twelve launcher languages and 30/60/120 FPS limits. Signed Windows builds and all four Linux package formats are available.",
-    changesFeatures: "Vulkan improvements for ASTRO BOT, Raiden IV, Severed Steel and Super Woden GP; save fixes for KeyWe and Jets, NGS2 audio work and motion sensor input.",
-    changesLimits: "Screenshots and FPS retain their original dates and limits. Linux is experimental; Windows game results do not establish Linux performance. Windows EXEs use the previous timestamped certificate.",
+    changesLauncher: "A green check marks games with Vulkan cache data. Both launchers can now extract FFPFSC archives, and Linux supports generic gamepads through evdev.",
+    changesFeatures: "Max Payne gets past the gray loading screen. Vulkan fixes improve ASTRO BOT and OXIDE Room 104. The experimental Windows DirectX 12 renderer handles more startup and menu scenes.",
+    changesLimits: "Raiden IV averaged 127.56 FPS over 1,800 frames of Stage 1-1 in one uncapped Windows run at 1080p on an RTX 3070 Ti. The slowest 60 frames averaged 87.72 FPS, so it still dips below 120 FPS.",
     linuxNote: "Linux requires glibc 2.31+, Linux 5.11+, GTK 3, X11/XWayland, PulseAudio and a Vulkan 1.2 driver. These system libraries are also required for the AppImage. Controller feedback remains Windows-only.",
     linuxGuide: "Linux installation and limitations",
     eyebrow: "Windows / Linux x64 · {channel}",
@@ -444,6 +444,7 @@ const en = {
         "Turkish, Japanese, Hindi and Korean; the language picker becomes two rows of six.",
       graphicsApi: "A Graphics API choice in Settings: Vulkan by default or the experimental native DirectX 12 backend on Windows. Linux stays on Vulkan.",
       fpsLimit: "An FPS limit on the Library page: 30, 60, 120 or Unlimited, applied to every completed flip with either renderer.",
+      v037: "A green check marks games with Vulkan cache data. Both launchers can now extract FFPFSC archives, and Linux supports generic gamepads through evdev.",
     },
     linuxEyebrow: "Linux",
     linuxHeading: "The Linux launcher",

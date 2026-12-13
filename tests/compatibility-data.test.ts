@@ -63,7 +63,7 @@ describe("compatibility dataset", () => {
     );
   });
 
-  it("reflects the twelve titles graded playable by the maintainer", () => {
+  it("reflects the thirteen titles graded playable by the maintainer", () => {
     expect(
       compatibility
         .filter((entry) => entry.tier === "playable")
@@ -81,15 +81,16 @@ describe("compatibility dataset", () => {
         "Mighty Morphin Power Rangers: Rita's Rewind",
         "Raiden IV x Mikado Remix",
         "Quake II (2023)",
+        "Severed Steel",
         "Terminator 2D: No Fate",
         "Subnautica: Below Zero",
       ].sort(),
     );
-    expect(countByTier().playable).toBe(12);
+    expect(countByTier().playable).toBe(13);
   });
 
   it("keeps in-game titles with severe defects short of playable", () => {
-    for (const slug of ["astro-bot", "severed-steel", "goat-simulator-3", "minecraft-legends", "dead-cells", "ghost-of-yotei", "gta-iii-definitive-edition", "monster-boy-and-the-cursed-kingdom"]) {
+    for (const slug of ["astro-bot", "goat-simulator-3", "minecraft-legends", "dead-cells", "ghost-of-yotei", "gta-iii-definitive-edition", "monster-boy-and-the-cursed-kingdom"]) {
       const game = findBySlug(slug);
       expect(game).toBeDefined();
       expect(game!.tier, slug).toBe("ingame");
@@ -114,7 +115,7 @@ describe("compatibility dataset", () => {
   it("attributes every measurement to the documented test host", () => {
     expect(compatibilityMeta.host).toBe("NVIDIA GeForce RTX 3070 Ti");
     expect(compatibilityMeta.testedOnRelease).toBe("0.3.2");
-    expect(compatibilityMeta.confirmedOn).toBe("2026-10-30");
+    expect(compatibilityMeta.confirmedOn).toBe("2026-12-13");
   });
 
   it("gives every entry a unique slug and a known tier", () => {
@@ -197,6 +198,8 @@ describe("test history", () => {
 
   it("attributes report changes to the release containing them", () => {
     for (const [id, release] of [
+      ["severed-steel-vulkan-20261213", null],
+      ["raiden-iv-release-20261212", "v0.3.7"],
       ["bhh-startup", "v0.3.3"],
       ["yotei-cache-memory", "v0.3.3"],
       ["jurassic-font-atlas-startup", "v0.3.4"],
@@ -215,10 +218,10 @@ describe("test history", () => {
       ["severed-steel-gameplay-20261021", null],
       ["severed-steel-menu-20261020", null],
       ["arkanoid-fiber-startup", null],
-      ["arkanoid-vulkan-playthrough-20261107", null],
-      ["arkanoid-d3d12-startup-20261107", null],
-      ["dreaming-sarah-d3d12-startup-20261107", null],
-      ["jets-d3d12-performance-20261107", null],
+      ["arkanoid-vulkan-playthrough-20261107", "v0.3.7"],
+      ["arkanoid-d3d12-startup-20261107", "v0.3.7"],
+      ["dreaming-sarah-d3d12-startup-20261107", "v0.3.7"],
+      ["jets-d3d12-performance-20261107", "v0.3.7"],
       ["arcade-spirits-pthread-semaphores", null],
       ["super-woden-gp-pthread-cleanup", null],
       ["super-woden-gp-ui-orientation-20261029", null],
@@ -263,7 +266,7 @@ describe("test history", () => {
     ]) {
       expect(history.find((run) => run.id === id)?.release, id ?? "").toBe(release);
     }
-    expect(history.filter((run) => run.release === null)).toHaveLength(76);
+    expect(history.filter((run) => run.release === null)).toHaveLength(63);
   });
 
   it("references captures that exist in public/", () => {

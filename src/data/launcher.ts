@@ -10,14 +10,11 @@ import type { Locale } from "@/i18n/config";
 export const commitUrl = (sha: string) =>
   `https://github.com/iStark/PS5PCEM/commit/${sha}`;
 
-/**
- * The newest development commit these pages describe: PKG/ZAR extraction. The
- * Graphics API card came in fafd205 and the four newest languages in 83948d3.
- */
+/** Launcher cache indicators and extraction support in 0.3.7. */
 export const launcherDevelopmentCommit = {
-  sha: "7f34d04",
-  date: "2026-10-29",
-  url: commitUrl("7f34d04"),
+  sha: "bdd57f0",
+  date: "2026-12-12",
+  url: commitUrl("bdd57f0"),
 } as const;
 
 export type LauncherLanguage = {
@@ -61,7 +58,7 @@ export const releasedLauncherLanguages = launcherLanguages.filter(
  */
 type LauncherTimelineEntry = {
   key: "alpha1" | "alpha4" | "beta1" | "v032" | "v033" | "v034" | "v035"
-    | "development" | "graphicsApi" | "fpsLimit";
+    | "development" | "graphicsApi" | "fpsLimit" | "v037";
 } & (
   | { version: string; commit: null }
   | { version: null; commit: string }
@@ -78,6 +75,7 @@ export const launcherTimeline: readonly LauncherTimelineEntry[] = [
   { key: "development", version: "0.3.6", commit: null },
   { key: "graphicsApi", version: "0.3.6", commit: null },
   { key: "fpsLimit", version: "0.3.6", commit: null },
+  { key: "v037", version: "0.3.7", commit: null },
 ] as const;
 
 /** The environment variables the launcher sets before starting game-run. */

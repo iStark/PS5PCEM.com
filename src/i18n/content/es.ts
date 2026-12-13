@@ -3,19 +3,17 @@ import type { Content } from "./en";
 const es: Content = {
   games: {
     "severed-steel": {
-      "status": "En juego · fallos gráficos · FPS bajos",
-      "headline": "Corregido el parpadeo de fotogramas negros en el primer nivel",
-      "summary": "PPSA05106 v01.000.000: New Game y Continue llegan a Trash Compactor con el objetivo Escape the Crusher. Las pruebas del 20–21 de octubre con una compilación en desarrollo requieren -noraytracing en ue4commandline.txt; el emulador no lo añade automáticamente.",
+      "status": "Playable · Completable",
+      "headline": "La tasa de fotogramas casi se duplica en el tutorial de salto con Vulkan",
+      "summary": "PPSA05106 v01.000.000 · Continue carga el tutorial de salto. La versión de desarrollo agrupa escrituras y evita borrar de nuevo las imágenes si su memoria sigue intacta.",
       "strengths": [
-        "La interfaz del menú permanece visible sobre el vídeo de fondo. Se verificaron la dificultad, la introducción, la recarga del primer nivel y el movimiento con teclado.",
-        "Los datos de exposición de la GPU llegan ahora a la memoria de la CPU antes de la señal de finalización; el usuario confirma que el parpadeo desapareció. También se corrigen el borrado del búfer de velocidad, el recorte de la posición final de los vértices y las vistas de profundidad en array de una capa."
+        "La interfaz del menú permanece visible sobre el vídeo de fondo. Se verificaron la dificultad, la introducción, la recarga del primer nivel y el movimiento con teclado."
       ],
       "limits": [
-        "La corrección completa de los gráficos sigue sin verificarse. El trazado de rayos no está implementado; aún hace falta el parámetro local -noraytracing. Un primer candidato falló al asignar memoria; no se han alcanzado 13 FPS.",
-        "Un disco de salida lleno también impidió preparar el vídeo. La repetición tuvo éxito tras borrar archivos de vídeo temporales antiguos. Calidad de audio, niveles posteriores, finalización y estabilidad prolongada sin verificar."
+        "La prueba cubrió una escena con cámara fija y la opción -noraytracing. Los cambios llegaron a la rama main después de la versión 0.3.7."
       ],
-      "performance": "Última medición sin movimiento: 261 fotogramas / 30,0004 s = 8,70 FPS. RTX 3070 Ti, Vulkan, Speed, cachés conservadas, salida 1920×1080; destinos internos de hasta 3264×1836. No demuestra una mejora de velocidad. Compilación en desarrollo; pruebas pausadas tras esta comprobación.",
-      "imageAlt": "Severed Steel, Trash Compactor tras corregir la visibilidad de la exposición, con objetivo e indicación de movimiento"
+      "performance": "La media subió de 11,00 a 21,55 FPS. Durante un minuto, las medias por intervalos de cinco segundos oscilaron entre 20,4 y 22,0 FPS. Windows · Ryzen 7 7700 · RTX 3070 Ti · 1080p · Vulkan · 3264×1836",
+      "imageAlt": "Tutorial de salto de Severed Steel con una franja azul luminosa en la pared"
     },
     "astro-bot": {
       "status": "En juego · gráficos mejorados · FPS bajos",
@@ -206,9 +204,9 @@ const es: Content = {
       ],
       "limits": [
         "Playable · Completable es la clasificación asignada por el responsable del proyecto. Esta prueba no verifica completar el juego ni la estabilidad prolongada.",
-        "La música de fondo sigue fallando: el usuario solo la oye al morir. No se han alcanzado 60 FPS sostenidos."
+        "La prueba de octubre reveló problemas con la música de fondo. La nueva prueba solo mide los FPS."
       ],
-      "performance": "39,75 FPS: 1193 fotogramas en 30,013 s; intervalos de un segundo entre 24,99 y 63,97 FPS. Combates posteriores más exigentes rondaron 18–22 FPS. Escenas variables, sin comparación controlada antes/después. RTX 3070 Ti, salida y objetivo interno observado de 1920×1080. Esta medición aún no incluye la última optimización de instantáneas de registros.",
+      "performance": "Raiden IV promedió 127,56 FPS en 1.800 fotogramas de la fase 1-1 sin límite de FPS en Windows a 1080p con una RTX 3070 Ti. El tramo más lento de 60 fotogramas bajó a 87,72 FPS, por debajo de 120 FPS.",
       "imageAlt": "Raiden IV con la nave, formación enemiga, balas y HUD; puntuación 14000"
     },
     "dead-cells": {
@@ -695,6 +693,15 @@ const es: Content = {
       "title": "Control confirmado, arreglos gráficos y dos capturas nuevas",
       "summary": "Los borrados RG16F DCC y el arreglo de propiedad del caché conservan las texturas preparadas. El responsable informa de gráficos corregidos tras reiniciar. La introducción alcanza 8,87 FPS en 266 fotogramas durante 30 segundos; los anteriores 6,97 FPS corresponden a otra escena. Pasan las pruebas GPU nativas y 64 configuraciones de sobrescritura. Los contadores de errores y recursos sin resolver están a cero en los fotogramas examinados; sigue pendiente revisar de nuevo el lugar del accidente. Una captura posterior de la cinemática aún muestra superficies con manchas y artefactos de color; los gráficos no están totalmente corregidos.",
       "imageAlt": "Introducción espacial de ASTRO BOT con planeta y asteroides tras los arreglos gráficos"
+    },
+    "severed-steel-vulkan-20261213": {
+      "title": "La tasa de fotogramas casi se duplica en el tutorial de salto con Vulkan",
+      "summary": "La media subió de 11,00 a 21,55 FPS. Durante un minuto, las medias por intervalos de cinco segundos oscilaron entre 20,4 y 22,0 FPS. La prueba cubrió una escena con cámara fija y la opción -noraytracing. Los cambios llegaron a la rama main después de la versión 0.3.7.",
+      "imageAlt": "Tutorial de salto de Severed Steel con una franja azul luminosa en la pared"
+    },
+    "raiden-iv-release-20261212": {
+      "title": "Raiden IV · Vulkan · 0.3.7",
+      "summary": "Raiden IV promedió 127,56 FPS en 1.800 fotogramas de la fase 1-1 sin límite de FPS en Windows a 1080p con una RTX 3070 Ti. El tramo más lento de 60 fotogramas bajó a 87,72 FPS, por debajo de 120 FPS."
     },
     "severed-steel-exposure-20261021": {
       "title": "Corregido el parpadeo de fotogramas negros en el primer nivel",

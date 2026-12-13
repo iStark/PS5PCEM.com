@@ -3,19 +3,17 @@ import type { Content } from "./en";
 const de: Content = {
   games: {
     "severed-steel": {
-      "status": "Im Spiel · Grafikfehler · niedrige FPS",
-      "headline": "Flackernde schwarze Bilder im ersten Level behoben",
-      "summary": "PPSA05106 v01.000.000: New Game und Continue erreichen Trash Compactor mit dem Ziel Escape the Crusher. Die Tests vom 20.–21. Oktober mit einem Entwicklungsbuild benötigen -noraytracing in der ue4commandline.txt des Spiels; der Emulator ergänzt den Parameter nicht automatisch.",
+      "status": "Playable · Completable",
+      "headline": "Fast doppelte Bildrate im Sprungtutorial mit Vulkan",
+      "summary": "PPSA05106 v01.000.000 · Über Continue gelangt man zum Sprungtutorial. Die Entwicklungsversion bündelt Schreibbefehle und überspringt erneutes Löschen bei unverändertem Bildspeicher.",
       "strengths": [
-        "Die Menüoberfläche bleibt über dem Hintergrundvideo sichtbar. Schwierigkeitswahl, Intro, erneutes Laden des ersten Levels und Bewegung per Tastatur wurden geprüft.",
-        "Die GPU-Belichtungsdaten erreichen den CPU-Speicher jetzt vor dem Abschlusssignal; der Nutzer bestätigt das Ende des Flackerns. Korrigiert wurden auch das Löschen des Geschwindigkeitsbuffers, das Clipping der endgültigen Vertexposition und einschichtige Tiefen-Array-Ansichten."
+        "Die Menüoberfläche bleibt über dem Hintergrundvideo sichtbar. Schwierigkeitswahl, Intro, erneutes Laden des ersten Levels und Bewegung per Tastatur wurden geprüft."
       ],
       "limits": [
-        "Eine vollständig korrekte Darstellung ist nicht bestätigt. Raytracing fehlt weiterhin; der lokale Parameter -noraytracing bleibt nötig. Ein erster Kandidat scheiterte an der Speicherzuweisung; 13 FPS sind noch nicht erreicht.",
-        "Ein voller Ausgabedatenträger verhinderte außerdem die Vorbereitung des Videos. Nach dem Entfernen alter temporärer Videodateien gelang der nächste Test. Tonqualität, spätere Level, vollständiges Durchspielen und Langzeitstabilität sind ungeprüft."
+        "Der Test umfasste eine Szene mit fester Kamera und -noraytracing. Die Änderungen kamen nach 0.3.7 in den main-Zweig."
       ],
-      "performance": "Letzte stationäre Messung: 261 Frames / 30,0004 s = 8,70 FPS. RTX 3070 Ti, Vulkan, Speed, vorhandene Caches, Ausgabe 1920×1080; interne Ziele bis 3264×1836. Eine Beschleunigung ist nicht belegt. Entwicklungsbuild; weitere Läufe sind pausiert.",
-      "imageAlt": "Severed Steel: Trash Compactor nach der Belichtungskorrektur, mit Ziel und Bewegungshinweis"
+      "performance": "Der Mittelwert stieg von 11,00 auf 21,55 FPS. Über eine Minute lagen die Fünfsekundenmittel zwischen 20,4 und 22,0 FPS. Windows · Ryzen 7 7700 · RTX 3070 Ti · 1080p · Vulkan · 3264×1836",
+      "imageAlt": "Sprungtutorial in Severed Steel mit blauem Leuchtstreifen an der Kletterwand"
     },
     "astro-bot": {
       "status": "Im Spiel · Grafik verbessert · niedrige FPS",
@@ -206,9 +204,9 @@ const de: Content = {
       ],
       "limits": [
         "Playable · Completable ist die Einstufung des Projektbetreibers. Ein vollständiger Durchlauf und Langzeitstabilität wurden hier nicht geprüft.",
-        "Hintergrundmusik bleibt fehlerhaft: Laut Nutzer ist sie nur beim Tod hörbar. Stabile 60 FPS sind nicht erreicht."
+        "Im Oktober gab es Probleme mit der Hintergrundmusik. Der neue Test misst nur die Bildrate."
       ],
-      "performance": "39,75 FPS: 1.193 Frames in 30,013 Sekunden; Einsekundenintervalle 24,99–63,97 FPS. Spätere anspruchsvolle Kämpfe lagen bei etwa 18–22 FPS. Wechselnde Szenen, kein kontrollierter Vorher-nachher-Vergleich. RTX 3070 Ti, Ausgabe und beobachtetes internes Ziel 1920×1080. Die letzte Register-Snapshot-Optimierung ist in diesem Messbuild noch nicht enthalten.",
+      "performance": "Raiden IV erreichte in Level 1-1 ohne Limit über 1.800 Bilder im Mittel 127,56 FPS unter Windows bei 1080p auf einer RTX 3070 Ti. Die langsamsten 60 Bilder lagen mit 87,72 FPS unter 120 FPS.",
       "imageAlt": "Raiden-IV-Gameplay mit Spielerschiff, Gegnerformation, Geschossen und HUD; Punktestand 14000"
     },
     "dead-cells": {
@@ -695,6 +693,15 @@ const de: Content = {
       "title": "Steuerung bestätigt: Grafikfixes und zwei neue Aufnahmen",
       "summary": "RG16F-DCC-Löschwerte und korrigierte Cache-Zuständigkeit erhalten vorbereitete Texturen. Der Betreuer meldet korrigierte Grafik nach dem Neustart. Das neue Intro erreicht 8,87 FPS über 266 Frames in 30 Sekunden; die früheren 6,97 FPS stammen aus einer anderen Spielszene. Native GPU-Prüfungen und 64 Überschreibkonfigurationen bestehen. Die geprüften Intro-Frames melden keine Fehler oder unaufgelösten Ressourcen; die erneute Prüfung der Absturzstelle steht aus. Eine spätere Aufnahme der Zwischensequenz zeigt weiterhin fleckige Oberflächen und Farbartefakte; die Grafik ist noch nicht vollständig korrigiert.",
       "imageAlt": "ASTRO BOT-Weltraumintro mit Planet und Asteroiden nach den Grafikfixes"
+    },
+    "severed-steel-vulkan-20261213": {
+      "title": "Fast doppelte Bildrate im Sprungtutorial mit Vulkan",
+      "summary": "Der Mittelwert stieg von 11,00 auf 21,55 FPS. Über eine Minute lagen die Fünfsekundenmittel zwischen 20,4 und 22,0 FPS. Der Test umfasste eine Szene mit fester Kamera und -noraytracing. Die Änderungen kamen nach 0.3.7 in den main-Zweig.",
+      "imageAlt": "Sprungtutorial in Severed Steel mit blauem Leuchtstreifen an der Kletterwand"
+    },
+    "raiden-iv-release-20261212": {
+      "title": "Raiden IV · Vulkan · 0.3.7",
+      "summary": "Raiden IV erreichte in Level 1-1 ohne Limit über 1.800 Bilder im Mittel 127,56 FPS unter Windows bei 1080p auf einer RTX 3070 Ti. Die langsamsten 60 Bilder lagen mit 87,72 FPS unter 120 FPS."
     },
     "severed-steel-exposure-20261021": {
       "title": "Flackernde schwarze Bilder im ersten Level behoben",

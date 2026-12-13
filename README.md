@@ -102,7 +102,7 @@ repository's own documentation, and the test suite pins them to it:
 | `src/data/compatibility.ts` | `docs/project-status.md` — slugs, tiers, captures, confirmation dates |
 | `src/data/history.ts` | `docs/development/*.md` and `docs/release-notes/*.md` — one entry per dated run |
 | `src/data/subsystems.ts` | `docs/implementation-status.md` |
-| `src/data/release.ts` | GitHub release `v0.3.6`, its release notes, and `SHA256SUMS.txt` |
+| `src/data/release.ts` | GitHub release `v0.3.7`, its release notes, and `SHA256SUMS.txt` |
 | `src/data/extractor.ts` | `zig-out/bin/pkgextractor.exe` behaviour |
 | `src/data/launcher.ts` | `src/launcher_common.zig`, `src/launcher.zig`, `src/launcher_linux.zig` and `docs/release-notes/*.md` — languages and their IDs, settings, environment variables, timeline |
 | `src/data/graphics.ts` | `src/graphics_api.zig`, `src/game_run.zig` and `docs/architecture/d3d12.md` — the two renderers, their `PS5_GRAPHICS_API` values and platforms |
@@ -130,6 +130,11 @@ the matching data file and run the tests — several assertions are written to
 fail on stale figures.
 
 ### Versions in test history
+
+The 0.3.7 update verifies all seven GitHub asset digests and sizes. Fourteen
+November reports first appeared in the 0.3.7 tag. The Raiden IV release
+measurement belongs to 0.3.7, while the December 13 Severed Steel Vulkan
+benchmark uses a later development build.
 
 A run's `release` identifies the published version containing its reported
 changes. Keep `null` for work not yet included in any release; the site displays

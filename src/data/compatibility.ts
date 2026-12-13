@@ -30,9 +30,9 @@ export const compatibility: CompatibilityEntry[] = [
   {
     slug: "severed-steel",
     title: "Severed Steel",
-    tier: "ingame",
-    confirmedOn: "2026-10-21",
-    image: "/images/severed-steel-exposure-fixed-2026-10-21.jpg",
+    tier: "playable",
+    confirmedOn: "2026-12-13",
+    image: "/images/severed-steel-vulkan-2026-12-13.jpg",
   },
   {
     slug: "astro-bot",
@@ -263,7 +263,7 @@ export const compatibility: CompatibilityEntry[] = [
 
 export const compatibilityMeta = {
   /** Newest maintainer confirmation across the dataset. */
-  confirmedOn: "2026-10-30",
+  confirmedOn: "2026-12-13",
   testedOnRelease: "0.3.2",
   host: "NVIDIA GeForce RTX 3070 Ti",
 } as const;

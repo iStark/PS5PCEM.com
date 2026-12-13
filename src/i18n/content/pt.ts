@@ -3,19 +3,17 @@ import type { Content } from "./en";
 const pt: Content = {
   games: {
     "severed-steel": {
-      "status": "Em jogo · defeitos gráficos · FPS baixo",
-      "headline": "Corrigida a intermitência de quadros pretos no primeiro nível",
-      "summary": "PPSA05106 v01.000.000: New Game e Continue chegam a Trash Compactor com o objetivo Escape the Crusher. Os testes de 20–21 de outubro numa versão em desenvolvimento exigem -noraytracing em ue4commandline.txt; o emulador não adiciona o parâmetro automaticamente.",
+      "status": "Playable · Completable",
+      "headline": "A taxa de quadros quase dobrou no tutorial de salto com Vulkan",
+      "summary": "PPSA05106 v01.000.000 · Continue carrega o tutorial de salto. A versão de desenvolvimento agrupa gravações e evita limpezas repetidas quando a memória da imagem permanece intacta.",
       "strengths": [
-        "A interface do menu permanece visível sobre o vídeo de fundo. Seleção de dificuldade, introdução, recarregamento do primeiro nível e movimento pelo teclado foram verificados.",
-        "Os dados de exposição da GPU agora chegam à memória da CPU antes do sinal de conclusão; o utilizador confirmou que a intermitência desapareceu. Também foram corrigidos a limpeza do buffer de velocidade, o recorte da posição final dos vértices e as vistas de profundidade em array de uma camada."
+        "A interface do menu permanece visível sobre o vídeo de fundo. Seleção de dificuldade, introdução, recarregamento do primeiro nível e movimento pelo teclado foram verificados."
       ],
       "limits": [
-        "A correção completa dos gráficos continua por verificar. O ray tracing não está implementado; o parâmetro local -noraytracing continua necessário. Uma primeira versão candidata falhou na alocação de memória; ainda não foram atingidos 13 FPS.",
-        "O disco de saída cheio também impediu a preparação do vídeo. O novo teste teve sucesso após remover ficheiros de vídeo temporários antigos. Qualidade do áudio, níveis seguintes, conclusão e estabilidade prolongada não verificadas."
+        "O teste cobriu uma cena com câmera fixa e a opção -noraytracing. As mudanças entraram na branch main após a versão 0.3.7."
       ],
-      "performance": "Última medição sem movimento: 261 quadros / 30,0004 s = 8,70 FPS. RTX 3070 Ti, Vulkan, Speed, caches mantidas, saída 1920×1080; alvos internos até 3264×1836. Não comprova um aumento de velocidade. Versão em desenvolvimento; testes pausados após esta verificação.",
-      "imageAlt": "Severed Steel, Trash Compactor após a correção dos dados de exposição, com objetivo e instrução de movimento"
+      "performance": "A média subiu de 11,00 para 21,55 FPS. Em um minuto, as médias por intervalo de cinco segundos ficaram entre 20,4 e 22,0 FPS. Windows · Ryzen 7 7700 · RTX 3070 Ti · 1080p · Vulkan · 3264×1836",
+      "imageAlt": "Tutorial de salto de Severed Steel com uma faixa azul luminosa na parede"
     },
     "astro-bot": {
       "status": "Em jogo · gráficos melhorados · FPS baixo",
@@ -206,9 +204,9 @@ const pt: Content = {
       ],
       "limits": [
         "Playable · Completable é a classificação atribuída pelo responsável do projeto. Este teste não verifica a conclusão do jogo nem a estabilidade em sessões longas.",
-        "A música de fundo continua incorreta: o usuário só a ouve ao morrer. Ainda não foram atingidos 60 FPS sustentados."
+        "O teste de outubro revelou problemas na música de fundo. O novo teste mede apenas a taxa de quadros."
       ],
-      "performance": "39,75 FPS: 1193 quadros em 30,013 s; intervalos de um segundo entre 24,99 e 63,97 FPS. Combates posteriores mais pesados ficaram em cerca de 18–22 FPS. Cenas variáveis, sem comparação controlada antes/depois. RTX 3070 Ti, saída e alvo interno observado de 1920×1080. A última otimização de snapshots de registros ainda não está incluída nesta medição.",
+      "performance": "Raiden IV teve média de 127,56 FPS em 1.800 quadros da fase 1-1 sem limite de FPS no Windows a 1080p com uma RTX 3070 Ti. O trecho mais lento de 60 quadros caiu para 87,72 FPS, abaixo de 120 FPS.",
       "imageAlt": "Raiden IV com nave, formação inimiga, projéteis e HUD; pontuação 14000"
     },
     "dead-cells": {
@@ -695,6 +693,15 @@ const pt: Content = {
       "title": "Controle confirmado, correções gráficas e duas novas capturas",
       "summary": "As limpezas RG16F DCC e a correção de propriedade do cache preservam texturas preparadas. O mantenedor relata gráficos corrigidos após reiniciar. A introdução registra 8,87 FPS em 266 quadros durante 30 segundos; os 6,97 FPS anteriores são de outra cena. Passaram os testes GPU nativos e 64 configurações de sobrescrita. Os contadores de erros e recursos não resolvidos estão zerados nos quadros analisados; a nova verificação do local da queda está pendente. Uma captura posterior da cena ainda mostra superfícies manchadas e artefatos de cor; os gráficos não foram totalmente corrigidos.",
       "imageAlt": "Introdução espacial de ASTRO BOT com planeta e asteroides após as correções gráficas"
+    },
+    "severed-steel-vulkan-20261213": {
+      "title": "A taxa de quadros quase dobrou no tutorial de salto com Vulkan",
+      "summary": "A média subiu de 11,00 para 21,55 FPS. Em um minuto, as médias por intervalo de cinco segundos ficaram entre 20,4 e 22,0 FPS. O teste cobriu uma cena com câmera fixa e a opção -noraytracing. As mudanças entraram na branch main após a versão 0.3.7.",
+      "imageAlt": "Tutorial de salto de Severed Steel com uma faixa azul luminosa na parede"
+    },
+    "raiden-iv-release-20261212": {
+      "title": "Raiden IV · Vulkan · 0.3.7",
+      "summary": "Raiden IV teve média de 127,56 FPS em 1.800 quadros da fase 1-1 sem limite de FPS no Windows a 1080p com uma RTX 3070 Ti. O trecho mais lento de 60 quadros caiu para 87,72 FPS, abaixo de 120 FPS."
     },
     "severed-steel-exposure-20261021": {
       "title": "Corrigida a intermitência de quadros pretos no primeiro nível",

@@ -3,19 +3,17 @@ import type { Content } from "./en";
 const fr: Content = {
   games: {
     "severed-steel": {
-      "status": "En jeu · défauts graphiques · FPS faibles",
-      "headline": "Clignotement des images noires corrigé au premier niveau",
-      "summary": "PPSA05106 v01.000.000 : New Game et Continue atteignent Trash Compactor avec l'objectif Escape the Crusher. Ces essais des 20–21 octobre sur une version de développement nécessitent -noraytracing dans ue4commandline.txt ; l'émulateur ne l'ajoute pas automatiquement.",
+      "status": "Playable · Completable",
+      "headline": "La fréquence d’images double presque dans le tutoriel de saut sous Vulkan",
+      "summary": "PPSA05106 v01.000.000 · Continue ouvre le tutoriel de saut. La version de développement regroupe les écritures et évite les effacements répétés quand la mémoire de l’image reste intacte.",
       "strengths": [
-        "L'interface du menu reste visible sur la vidéo de fond. Le choix de difficulté, l'introduction, le rechargement du premier niveau et le déplacement au clavier sont vérifiés.",
-        "Les données d’exposition du GPU atteignent désormais la mémoire CPU avant le signal de fin ; l’utilisateur confirme la disparition du clignotement. L’effacement du tampon de vitesse, le clipping de la position finale des sommets et les vues de profondeur en tableau à une couche sont corrigés."
+        "L'interface du menu reste visible sur la vidéo de fond. Le choix de difficulté, l'introduction, le rechargement du premier niveau et le déplacement au clavier sont vérifiés."
       ],
       "limits": [
-        "La justesse complète du rendu reste à vérifier. Le ray tracing n’est pas implémenté ; le paramètre local -noraytracing reste nécessaire. Un premier candidat a échoué à allouer de la mémoire ; les 13 FPS ne sont pas atteints.",
-        "Un disque de sortie plein a également bloqué la préparation de la vidéo. Le nouvel essai a réussi après suppression d'anciens fichiers vidéo temporaires. Qualité audio, niveaux suivants, fin du jeu et stabilité prolongée non vérifiés."
+        "Le test couvre une scène à caméra fixe avec l’option -noraytracing. Ces changements ont rejoint la branche main après la sortie de la version 0.3.7."
       ],
-      "performance": "Dernière mesure immobile : 261 images / 30,0004 s = 8,70 FPS. RTX 3070 Ti, Vulkan, Speed, caches conservés, sortie 1920×1080 ; cibles internes jusqu’à 3264×1836. Aucun gain de vitesse n’est établi. Build de développement ; essais suspendus après cette vérification.",
-      "imageAlt": "Severed Steel, Trash Compactor après la correction de l’exposition, avec objectif et indication de déplacement"
+      "performance": "La moyenne passe de 11,00 à 21,55 FPS. Sur une minute, les moyennes par tranche de cinq secondes vont de 20,4 à 22,0 FPS. Windows · Ryzen 7 7700 · RTX 3070 Ti · 1080p · Vulkan · 3264×1836",
+      "imageAlt": "Tutoriel de saut de Severed Steel avec une bande bleue lumineuse sur le mur à escalader"
     },
     "astro-bot": {
       "status": "En jeu · graphismes améliorés · FPS faibles",
@@ -206,9 +204,9 @@ const fr: Content = {
       ],
       "limits": [
         "Playable · Completable est la classification du responsable du projet. Ce test ne valide ni une partie complète ni la stabilité sur une longue session.",
-        "La musique de fond reste incorrecte : l’utilisateur ne l’entend qu’à la mort. Les 60 FPS stables ne sont pas atteints."
+        "Le test d’octobre avait révélé des problèmes de musique de fond. Le nouveau test mesure uniquement la fréquence d’images."
       ],
-      "performance": "39,75 FPS : 1 193 images en 30,013 s, intervalles d’une seconde entre 24,99 et 63,97 FPS. Des combats plus lourds ont ensuite affiché environ 18–22 FPS. Scènes variables, sans comparaison avant/après contrôlée. RTX 3070 Ti, sortie et cible interne observée à 1920×1080. La dernière optimisation des instantanés de registres ne figure pas dans cette mesure.",
+      "performance": "Sous Windows à 1080p sur une RTX 3070 Ti, Raiden IV atteint 127,56 FPS en moyenne sur 1 800 images du niveau 1-1 sans limite de fréquence. Les 60 images les plus lentes tombent à 87,72 FPS, sous les 120 FPS.",
       "imageAlt": "Gameplay de Raiden IV avec le vaisseau, une formation ennemie, les tirs et le HUD ; score 14000"
     },
     "dead-cells": {
@@ -695,6 +693,15 @@ const fr: Content = {
       "title": "Contrôle confirmé, corrections graphiques et deux nouvelles captures",
       "summary": "Les effacements RG16F DCC et la correction de propriété du cache préservent les textures préparées. Le mainteneur signale des graphismes corrigés après redémarrage. L’introduction atteint 8,87 FPS sur 266 images en 30 secondes ; les anciens 6,97 FPS proviennent d’une autre scène jouable. Les tests GPU natifs et 64 configurations de réécriture réussissent. Aucun compteur d’erreur ou de ressource non résolue sur les images d’introduction examinées ; la nouvelle vérification du site du crash reste à faire. Une capture ultérieure de la cinématique montre encore des surfaces tachetées et des artefacts de couleur ; les graphismes ne sont pas entièrement corrigés.",
       "imageAlt": "Introduction spatiale d’ASTRO BOT avec planète et astéroïdes après les corrections"
+    },
+    "severed-steel-vulkan-20261213": {
+      "title": "La fréquence d’images double presque dans le tutoriel de saut sous Vulkan",
+      "summary": "La moyenne passe de 11,00 à 21,55 FPS. Sur une minute, les moyennes par tranche de cinq secondes vont de 20,4 à 22,0 FPS. Le test couvre une scène à caméra fixe avec l’option -noraytracing. Ces changements ont rejoint la branche main après la sortie de la version 0.3.7.",
+      "imageAlt": "Tutoriel de saut de Severed Steel avec une bande bleue lumineuse sur le mur à escalader"
+    },
+    "raiden-iv-release-20261212": {
+      "title": "Raiden IV · Vulkan · 0.3.7",
+      "summary": "Sous Windows à 1080p sur une RTX 3070 Ti, Raiden IV atteint 127,56 FPS en moyenne sur 1 800 images du niveau 1-1 sans limite de fréquence. Les 60 images les plus lentes tombent à 87,72 FPS, sous les 120 FPS."
     },
     "severed-steel-exposure-20261021": {
       "title": "Clignotement des images noires corrigé au premier niveau",

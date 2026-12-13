@@ -3,19 +3,17 @@ import type { Content } from "./en";
 const tr: Content = {
   games: {
     "severed-steel": {
-      "status": "Oyun içinde · grafik hataları · düşük FPS",
-      "headline": "İlk bölümdeki siyah kare titremesi düzeltildi",
-      "summary": "PPSA05106 v01.000.000: New Game ve Continue, Escape the Crusher hedefiyle Trash Compactor bölümüne ulaşıyor. 20–21 Ekim geliştirme derlemesi testleri, oyunun ue4commandline.txt dosyasında -noraytracing gerektiriyor; emülatör bunu otomatik eklemiyor.",
+      "status": "Oynanabilir · Bitirilebilir",
+      "headline": "Vulkan ile zıplama eğitiminde kare hızı neredeyse iki katına çıktı",
+      "summary": "PPSA05106 v01.000.000 · Continue seçeneği zıplama eğitimini yüklüyor. Geliştirme sürümü yazma komutlarını grupluyor ve görüntü belleği değişmediyse tekrar temizlemiyor.",
       "strengths": [
-        "Menü arayüzü artık arka plan videosunun üzerinde görünür kalıyor. Zorluk seçimi, giriş videosu, ilk bölümün yeniden yüklenmesi ve klavyeyle hareket doğrulandı.",
-        "GPU pozlama verileri artık tamamlanma sinyalinden önce CPU belleğine ulaşıyor; kullanıcı titremenin kaybolduğunu doğruladı. Hız tamponu temizliği, son köşe konumunun kırpılması ve tek katmanlı derinlik dizisi görünümleri de düzeltildi."
+        "Menü arayüzü artık arka plan videosunun üzerinde görünür kalıyor. Zorluk seçimi, giriş videosu, ilk bölümün yeniden yüklenmesi ve klavyeyle hareket doğrulandı."
       ],
       "limits": [
-        "Grafiklerin bütünüyle doğru olduğu henüz doğrulanmadı. Işın izleme uygulanmadı; yerel -noraytracing parametresi hâlâ gerekli. İlk aday sürüm bellek ayırma hatası verdi; 13 FPS hedefine ulaşılmadı.",
-        "Çıkış diskinin dolması da video hazırlığını engelledi. Eski geçici video dosyaları silindikten sonra tekrar başarılı oldu. Ses kalitesi, sonraki bölümler, oyunu bitirme ve uzun süreli kararlılık doğrulanmadı."
+        "Test, sabit kamerayla ve -noraytracing seçeneğiyle tek bir sahnede yapıldı. Değişiklikler 0.3.7 yayımlandıktan sonra main dalına eklendi."
       ],
-      "performance": "Son sabit sahne ölçümü: 261 kare / 30,0004 sn = 8,70 FPS. RTX 3070 Ti, Vulkan, Speed, korunmuş önbellekler, 1920×1080 çıkış; 3264×1836 boyutuna kadar dahili hedefler. Hız artışı kanıtlanmış değil. Geliştirme derlemesi; bu kontrolden sonra denemeler duraklatıldı.",
-      "imageAlt": "Pozlama verisi düzeltmesinden sonra Severed Steel Trash Compactor, görev ve hareket ipucuyla"
+      "performance": "Ortalama 11,00 FPS’den 21,55 FPS’ye yükseldi. Bir dakika boyunca beş saniyelik ortalamalar 20,4 ile 22,0 FPS arasında değişti. Windows · Ryzen 7 7700 · RTX 3070 Ti · 1080p · Vulkan · 3264×1836",
+      "imageAlt": "Severed Steel zıplama eğitiminde duvardaki parlak mavi şerit"
     },
     "astro-bot": {
       "status": "Oyun içinde · grafikler iyileşti · düşük FPS",
@@ -202,14 +200,14 @@ const tr: Content = {
       "summary": "17 Ekim geliştirme sürümü: NGS2 ses havuzu artık ana sesle birlikte 1.024 örnekleyici sesini barındırıyor. ATRAC9 kod çözme ve bellekteki dalga biçimi ayrıştırma ses efektlerini geri getiriyor. Uyumlu işleme geçişleri ve örneklenmiş görüntü tanımlayıcı bankaları sürücü yükünü azaltıyor.",
       "strengths": [
         "İlk OverKill bölümü oyuncu gemisini, düşmanları, mermileri, araziyi ve HUD'u çiziyor; ölüm ve devam etme denetlendi.",
-        "Kullanıcı menü düğmesi seslerini doğruladı. Denetlenen karelerde çizim/dispatch hatası veya desteklenmeyen compute işlemi bildirilmiyor.",
+        "Kullanıcı menü düğmesi seslerini doğruladı. Denetlenen karelerde çizim/dispatch hatası veya desteklenmeyen compute işlemi bildirilmiyor."
       ],
       "limits": [
         "Oynanabilir · Bitirilebilir, geliştiricinin verdiği derecedir. Bu çalıştırma oyunun tamamen bitirilmesini veya uzun oturum kararlılığını doğrulamadı.",
-        "Arka plan müziği hâlâ yanlış: kullanıcı onu yalnızca ölüm anı civarında duyuyor. Sürekli 60 FPS'ye ulaşılmadı.",
+        "Ekim testinde arka plan müziğinde sorun vardı. Yeni test yalnızca kare hızını ölçüyor."
       ],
-      "performance": "39,75 FPS: 30,013 saniyede 1.193 kare, bir saniyelik aralıklar 24,99–63,97 FPS. Sonraki yoğun çatışmalarda yaklaşık 18–22 FPS gözlendi. Hareketli sahnelerdir; kontrollü bir önce/sonra karşılaştırması değildir. RTX 3070 Ti, 1920×1080 çıkış ve gözlenen iç hedef. Son anlık görüntü optimizasyonu bu zamanlanmış adayda yer almıyor.",
-      "imageAlt": "Oyuncu gemisi, düşman dizilişi, mermiler ve HUD ile Raiden IV oynanışı; skor 14000",
+      "performance": "Windows’ta RTX 3070 Ti ile 1080p çözünürlükte ve FPS sınırı olmadan Raiden IV, 1-1 bölümünün 1.800 karesinde ortalama 127,56 FPS verdi. En yavaş 60 karede ortalama 87,72 FPS’ye düştü ve 120 FPS’nin altında kaldı.",
+      "imageAlt": "Oyuncu gemisi, düşman dizilişi, mermiler ve HUD ile Raiden IV oynanışı; skor 14000"
     },
     "dead-cells": {
       "status": "Ana menü · ilk bölüm çiziliyor · oynanabilirlik doğrulanmadı",
@@ -634,6 +632,15 @@ const tr: Content = {
       "title": "Kontrol doğrulandı, grafikler düzeltildi ve iki yeni görüntü eklendi",
       "summary": "RG16F DCC temizlemeleri ve önbellek sahipliği düzeltmesi hazırlanmış dokuları koruyor. Geliştirici yeniden başlatınca grafiklerin düzeldiğini bildirdi. Yeni giriş 30 saniyede 266 kareyle 8,87 FPS; önceki 6,97 FPS başka bir oyun sahnesinden. Yerel GPU testleri ve 64 üzerine yazma yapılandırması geçti. İncelenen giriş karelerinde hata ve çözülemeyen kaynak sayaçları sıfır; kaza sahnesinin yeniden kontrolü bekleniyor. Ara sahnenin daha sonraki bir karesinde lekeli yüzeyler ve renk bozulmaları hâlâ görülüyor; grafikler tamamen düzeltilmiş değil.",
       "imageAlt": "Grafik düzeltmelerinden sonra gezegen ve asteroitlerin görüldüğü ASTRO BOT uzay girişi"
+    },
+    "severed-steel-vulkan-20261213": {
+      "title": "Vulkan ile zıplama eğitiminde kare hızı neredeyse iki katına çıktı",
+      "summary": "Ortalama 11,00 FPS’den 21,55 FPS’ye yükseldi. Bir dakika boyunca beş saniyelik ortalamalar 20,4 ile 22,0 FPS arasında değişti. Test, sabit kamerayla ve -noraytracing seçeneğiyle tek bir sahnede yapıldı. Değişiklikler 0.3.7 yayımlandıktan sonra main dalına eklendi.",
+      "imageAlt": "Severed Steel zıplama eğitiminde duvardaki parlak mavi şerit"
+    },
+    "raiden-iv-release-20261212": {
+      "title": "Raiden IV · Vulkan · 0.3.7",
+      "summary": "Windows’ta RTX 3070 Ti ile 1080p çözünürlükte ve FPS sınırı olmadan Raiden IV, 1-1 bölümünün 1.800 karesinde ortalama 127,56 FPS verdi. En yavaş 60 karede ortalama 87,72 FPS’ye düştü ve 120 FPS’nin altında kaldı."
     },
     "severed-steel-exposure-20261021": {
       "title": "İlk bölümdeki siyah kare titremesi düzeltildi",

@@ -30,19 +30,17 @@ export type Content = {
 const content: Content = {
   games: {
     "severed-steel": {
-      "status": "In-game · rendering defects · low FPS",
-      "headline": "Black-frame flicker fixed in the first level",
-      "summary": "PPSA05106 v01.000.000: New Game and Continue reach Trash Compactor with the Escape the Crusher objective. These October 20–21 development-build checks require the game's own -noraytracing switch in ue4commandline.txt; the runner does not add it automatically.",
+      "status": "Playable · Completable",
+      "headline": "Vulkan frame rate nearly doubles in the jump tutorial",
+      "summary": "PPSA05106 v01.000.000 · Continue loads the jump tutorial. The development build batches command writes and skips repeated clears when image memory is unchanged.",
       "strengths": [
-        "Menu UI now stays visible over its background movie. Difficulty selection, the introduction, first-level reload and keyboard movement were verified.",
-        "GPU exposure data now reaches CPU memory before completion; the user confirms that flicker disappeared. Velocity-buffer clears, final-position clipping and single-layer depth array views are corrected."
+        "Menu UI now stays visible over its background movie. Difficulty selection, the introduction, first-level reload and keyboard movement were verified."
       ],
       "limits": [
-        "Full rendering correctness remains unverified. Ray tracing is not implemented; the local -noraytracing workaround remains necessary. An initial candidate failed memory allocation; 13 FPS has not been reached.",
-        "Movie staging also failed when the output disk was full. The successful repeat followed removal of old temporary movie files. Audio quality, later levels, completion and long-session stability remain unverified."
+        "This test covered one scene with a fixed camera and the game’s -noraytracing option. The changes landed on main after 0.3.7."
       ],
-      "performance": "Latest stationary check: 261 flips / 30.0004 s = 8.70 FPS. RTX 3070 Ti, Vulkan, Speed, retained caches, 1920×1080 output; internal targets up to 3264×1836. This does not establish a speedup. Development build; testing paused after this check.",
-      "imageAlt": "Severed Steel Trash Compactor after the exposure visibility fix, with objective and movement prompt"
+      "performance": "The average rose from 11.00 to 21.55 FPS. Over 60 seconds, five-second averages ranged from 20.4 to 22.0 FPS. Windows · Ryzen 7 7700 · RTX 3070 Ti · 1080p · Vulkan · 3264×1836",
+      "imageAlt": "Severed Steel jump tutorial with a glowing blue stripe on the climbing wall"
     },
     "astro-bot": {
       "status": "In-game · graphics improved · low FPS",
@@ -233,9 +231,9 @@ const content: Content = {
       ],
       "limits": [
         "Playable · Completable is the maintainer-assigned grade. This run did not verify a complete playthrough or long-session stability.",
-        "Background music remains incorrect: the user hears it only around death. Sustained 60 FPS has not been reached."
+        "The October run had issues with background music. The new benchmark only measures frame rate."
       ],
-      "performance": "39.75 FPS: 1,193 frames in 30.013 seconds, one-second intervals 24.99–63.97 FPS. Later heavy combat was observed around 18–22 FPS. Moving scenes, not a controlled before/after comparison. RTX 3070 Ti, 1920×1080 output and observed internal target. The final snapshot optimization is not included in this timed candidate.",
+      "performance": "Raiden IV averaged 127.56 FPS over 1,800 frames of Stage 1-1 in one uncapped Windows run at 1080p on an RTX 3070 Ti. The slowest 60 frames averaged 87.72 FPS, so it still dips below 120 FPS.",
       "imageAlt": "Raiden IV gameplay with the player ship, enemy formation, bullets and HUD; score 14000"
     },
     "dead-cells": {
@@ -721,6 +719,15 @@ const content: Content = {
       "title": "Character control confirmed; graphics fixes and two new captures",
       "summary": "RG16F DCC clears and a texture-cache ownership fix preserve prepared images. The maintainer reports corrected graphics after restart. The new cinematic averages 8.87 FPS over 266 frames in 30 seconds; the earlier 6.97 FPS gameplay sample is a different scene. Native GPU checks and 64 overwrite configurations pass. Sampled cinematic error and unresolved-resource counters are zero; the matching crash-site recheck remains pending. A later cinematic capture still shows patchy surfaces and color artifacts; the graphics are not fully corrected.",
       "imageAlt": "ASTRO BOT opening space scene with planet and asteroids after the graphics fixes"
+    },
+    "severed-steel-vulkan-20261213": {
+      "title": "Vulkan frame rate nearly doubles in the jump tutorial",
+      "summary": "The average rose from 11.00 to 21.55 FPS. Over 60 seconds, five-second averages ranged from 20.4 to 22.0 FPS. This test covered one scene with a fixed camera and the game’s -noraytracing option. The changes landed on main after 0.3.7.",
+      "imageAlt": "Severed Steel jump tutorial with a glowing blue stripe on the climbing wall"
+    },
+    "raiden-iv-release-20261212": {
+      "title": "Raiden IV · Vulkan · 0.3.7",
+      "summary": "Raiden IV averaged 127.56 FPS over 1,800 frames of Stage 1-1 in one uncapped Windows run at 1080p on an RTX 3070 Ti. The slowest 60 frames averaged 87.72 FPS, so it still dips below 120 FPS."
     },
     "severed-steel-exposure-20261021": {
       "title": "Black-frame flicker fixed in the first level",
