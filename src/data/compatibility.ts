@@ -28,6 +28,13 @@ export type CompatibilityEntry = {
 
 export const compatibility: CompatibilityEntry[] = [
   {
+    slug: "gothic-ii-complete-classic",
+    title: "Gothic II Complete Classic",
+    tier: "intro",
+    confirmedOn: "2026-12-15",
+    image: "/images/gothic-ii-vulkan-2026-12-15.jpg",
+  },
+  {
     slug: "record-of-lodoss-war",
     title: "Record of Lodoss War -Deedlit in Wonder Labyrinth-",
     tier: "playable",
@@ -270,7 +277,7 @@ export const compatibility: CompatibilityEntry[] = [
 
 export const compatibilityMeta = {
   /** Newest maintainer confirmation across the dataset. */
-  confirmedOn: "2026-12-13",
+  confirmedOn: "2026-12-15",
   testedOnRelease: "0.3.2",
   host: "NVIDIA GeForce RTX 3070 Ti",
 } as const;

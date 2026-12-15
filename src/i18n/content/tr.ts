@@ -2,6 +2,19 @@ import type { Content } from "./en";
 
 const tr: Content = {
   games: {
+    "gothic-ii-complete-classic": {
+      "status": "Giriş ve menüler",
+      "headline": "Gothic II Vulkan ile açılıyor ve giriş videosu artık doğru renklerle oynuyor",
+      "summary": "PPSA26050 v01.000.000 · Yükleyici 1.305 içe aktarmanın tümünü çözüyor. Vulkan, her pikselde renk ve parlaklığı hizalamak için oyunun kendi gölgelendiricisini kullanıyor.",
+      "strengths": [
+        "Her iki logo ve yeni oyunun açılış videosu artık sol üst köşede küçük bir kopya olmadan oynuyor."
+      ],
+      "limits": [
+        "Xardas ile ilk konuşmada koyu bir arka planda yalnızca metin görünüyor. 3B sahne görüntülenmiyor ve oynanış henüz doğrulanmadı."
+      ],
+      "performance": "Windows · RTX 3070 Ti · 1080p · Vulkan",
+      "imageAlt": "Açılış videosunda büyük bir kayanın altında kamp ateşinin çevresine toplanan bir grup"
+    },
     "record-of-lodoss-war": {
       "status": "Playable · Completable",
       "headline": "Ses düzeltmesinden sonra Vulkan ile labirente girilebiliyor",
@@ -645,6 +658,11 @@ const tr: Content = {
       "title": "Kontrol doğrulandı, grafikler düzeltildi ve iki yeni görüntü eklendi",
       "summary": "RG16F DCC temizlemeleri ve önbellek sahipliği düzeltmesi hazırlanmış dokuları koruyor. Geliştirici yeniden başlatınca grafiklerin düzeldiğini bildirdi. Yeni giriş 30 saniyede 266 kareyle 8,87 FPS; önceki 6,97 FPS başka bir oyun sahnesinden. Yerel GPU testleri ve 64 üzerine yazma yapılandırması geçti. İncelenen giriş karelerinde hata ve çözülemeyen kaynak sayaçları sıfır; kaza sahnesinin yeniden kontrolü bekleniyor. Ara sahnenin daha sonraki bir karesinde lekeli yüzeyler ve renk bozulmaları hâlâ görülüyor; grafikler tamamen düzeltilmiş değil.",
       "imageAlt": "Grafik düzeltmelerinden sonra gezegen ve asteroitlerin görüldüğü ASTRO BOT uzay girişi"
+    },
+    "gothic-ii-vulkan-20261215": {
+      "title": "Gothic II Vulkan ile açılıyor ve giriş videosu artık doğru renklerle oynuyor",
+      "summary": "Her iki logo ve yeni oyunun açılış videosu artık sol üst köşede küçük bir kopya olmadan oynuyor. Xardas ile ilk konuşmada koyu bir arka planda yalnızca metin görünüyor. 3B sahne görüntülenmiyor ve oynanış henüz doğrulanmadı.",
+      "imageAlt": "Açılış videosunda büyük bir kayanın altında kamp ateşinin çevresine toplanan bir grup"
     },
     "record-of-lodoss-war-vulkan-20261213": {
       "title": "Ses düzeltmesinden sonra Vulkan ile labirente girilebiliyor",

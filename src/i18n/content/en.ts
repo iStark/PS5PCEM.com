@@ -29,6 +29,19 @@ export type Content = {
 
 const content: Content = {
   games: {
+    "gothic-ii-complete-classic": {
+      "status": "Intro and menus",
+      "headline": "Gothic II opens on Vulkan with the intro in full colour",
+      "summary": "PPSA26050 v01.000.000 · The loader resolves all 1,305 imports. Vulkan now uses the game’s shader to align the colour and brightness of each frame.",
+      "strengths": [
+        "Both logos and the New Game cinematic play without the small duplicate in the upper left."
+      ],
+      "limits": [
+        "The first dialogue with Xardas shows text over a dark background. The 3D scene is missing and gameplay remains unverified."
+      ],
+      "performance": "Windows · RTX 3070 Ti · 1080p · Vulkan",
+      "imageAlt": "A group gathers around a campfire under a large rock in the opening cinematic"
+    },
     "record-of-lodoss-war": {
       "status": "Playable · Completable",
       "headline": "Vulkan now reaches Stage 1 after the audio startup fix",
@@ -732,6 +745,11 @@ const content: Content = {
       "title": "Character control confirmed; graphics fixes and two new captures",
       "summary": "RG16F DCC clears and a texture-cache ownership fix preserve prepared images. The maintainer reports corrected graphics after restart. The new cinematic averages 8.87 FPS over 266 frames in 30 seconds; the earlier 6.97 FPS gameplay sample is a different scene. Native GPU checks and 64 overwrite configurations pass. Sampled cinematic error and unresolved-resource counters are zero; the matching crash-site recheck remains pending. A later cinematic capture still shows patchy surfaces and color artifacts; the graphics are not fully corrected.",
       "imageAlt": "ASTRO BOT opening space scene with planet and asteroids after the graphics fixes"
+    },
+    "gothic-ii-vulkan-20261215": {
+      "title": "Gothic II opens on Vulkan with the intro in full colour",
+      "summary": "Both logos and the New Game cinematic play without the small duplicate in the upper left. The first dialogue with Xardas shows text over a dark background. The 3D scene is missing and gameplay remains unverified.",
+      "imageAlt": "A group gathers around a campfire under a large rock in the opening cinematic"
     },
     "record-of-lodoss-war-vulkan-20261213": {
       "title": "Vulkan now reaches Stage 1 after the audio startup fix",

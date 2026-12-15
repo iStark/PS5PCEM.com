@@ -62,6 +62,10 @@ const tr: Dictionary = {
       title: "Desteklenen diller — PS5PCEM başlatıcısı ve web sitesi",
       description: "PS5PCEM, başlatıcıda ve bu sitede on iki dil konuşur: İngilizce, Rusça, Almanca, Fransızca, Çince, İspanyolca, Arapça, Portekizce, Türkçe, Japonca, Hintçe ve Korece.",
     },
+    press: {
+      title: "Basında PS5PCEM — makaleler, rehberler ve sürüm haberleri",
+      description: "PS5PCEM'in adının geçtiği makaleler, rehberler ve sürüm haberleri; her biri yazıldığı dilde, yayın organı, yazar, tarih ve orijinal bağlantısıyla.",
+    },
   },
 
   nav: {
@@ -75,6 +79,7 @@ const tr: Dictionary = {
     games: "Oyunlar",
     launcher: "Başlatıcı",
     languages: "Diller",
+    press: "Basında",
   },
 
   tiers: {
@@ -452,6 +457,45 @@ const tr: Dictionary = {
     reportBody: "Türkçe, Japonca, Hintçe ve Korece çeviriler yenidir. İfade sorunlarını bir ekran görüntüsü ve yanlış okunan ifadeyle birlikte GitHub issues üzerinden bildirin.",
     reportCta: "Issue aç",
     launcherCta: "Başlatıcı hakkında",
+  },
+
+  press: {
+    eyebrow: "Basın",
+    heading: "Basında PS5PCEM",
+    lead: "PS5PCEM'in adının geçtiği makaleler, rehberler ve sürüm haberleri. Her başlık yayımlandığı dilde kalır ve orijinal kaynağa gider; kısa özetler bize, alıntılar yayın organlarının kendi sözlerine aittir.",
+    statPublications: "Yayın",
+    statOutlets: "Yayın organı",
+    statLanguages: "Dil",
+    statFirst: "İlk söz edilme",
+    ownHeading: "Türkçe",
+    ownLead: "Türkçe yazılmış yayınlar, en yeniden eskiye.",
+    ownEmptyTitle: "Henüz Türkçe bir yayın yok",
+    ownEmptyBody: "Şimdiye kadar hiçbir Türkçe yayın organı PS5PCEM hakkında yazmadı. Diğer dillerdeki yayınlar aşağıda.",
+    otherHeading: "Diğer dillerde",
+    otherLead: "Yazıldıkları dile göre gruplanmış, en yeniden eskiye.",
+    byline: "yazar: {author}",
+    updated: "{date} tarihinde güncellendi",
+    alsoOn: "Ayrıca {outlet} üzerinde yayımlandı.",
+    issueTitle: "PS5PCEM hakkında mı yazdınız?",
+    issueBody: "Bağlantıyı {link} üzerinden gönderin; yayın burada kendi dilinin bölümüne eklenir. Yalnızca PS5PCEM'in adının geçtiği yazılar listelenir ve her kayıt metni kopyalamak yerine orijinaline bağlantı verir.",
+    issueLink: "GitHub issues",
+    kinds: {
+      news: "Sürüm haberi",
+      article: "Makale",
+      guide: "Rehber",
+      forum: "Forum haberi",
+    },
+    items: {
+      emuFrance035: "{version} sürümü hakkında: yerel Linux paketleri (.deb, .rpm, pacman ve AppImage), Windows'ta DualSense ve DualShock 4 titreşimi ve ışık çubuğu, ses düzeltmeleri ve belgelenen 15 yeni oyun.",
+      emuFrance034: "{version} sürümü hakkında: kurulu paketlerden oyunların başlamaması sorununun düzeltilmesi, yazı tipi çizimi, genişletilmiş RDNA2 gölgelendirici desteği ve varsayılan 1920×1080 SDR çıkış.",
+      gadgetReview: "PS5 emülasyonunun ilerlemesine dair Reddit'teki doğrulanmamış bir iddia üzerine. Makale PS5PCEM'in belgelerini bir referans noktası olarak gösteriyor: bazı oyunlar oynanışa ulaşıyor, ancak sonuçlar hâlâ oyuna ve donanıma göre değişiyor.",
+      emuFrance033: "{version} sürümü hakkında: Subnautica: Below Zero oynanabilir bir sahneye ulaşıyor, GTA III'te yürünüp araç sürülebiliyor, Little Nightmares açılış sahnesine ulaşıyor; ayrıca görüntü ve kayıt düzeltmeleri.",
+      emuFrance032: "{version} sürümü hakkında: oynanabilir olduğu doğrulanan daha fazla oyun, Ghost of Yōtei'de video sesi ve sonraki 3D sahneler, paralel gölgelendirici derleme ve başlatıcıyla birlikte gelen paket çıkarıcı.",
+      emuFrance031: "{version} sürümü hakkında: AVX-512 desteklemeyen işlemcilerde açılış çökmesi giderildi, Ghost of Yōtei tam bir 3D sahneyi 0,6 FPS ile çiziyor, Dreaming Sarah 60 FPS ile bitirilebiliyor, başlatıcı Vulkan'ı denetliyor.",
+      emuFrance030: "{version} sürümü hakkında: sonuna kadar oynanabilen dört oyun, sağdan sola Arapça dahil sekiz dilde başlatıcı ve Ghost of Yōtei girişinin kesintisiz oynatılması.",
+      heldGames: "Gerçek PS5 emülatörlerini dolandırıcı sitelerden ayırmaya yönelik bir rehber. PS5PCEM'i Zig ile yazılmış, GPL lisanslı ve çok erken aşamadaki gerçek bir emülatör olarak tanımlıyor; Terminator 2D, Jets 'n' Guns 2, Asterix & Obelix ve The Precinct oynanışa ulaşıyor.",
+      emuTalk: "{version} sürümünün çıkışını duyuran forum haberi; ekran görüntüleri ve depo ile uyumluluk durumu bağlantılarıyla.",
+    },
   },
 
   footer: {

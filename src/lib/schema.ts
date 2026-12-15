@@ -4,6 +4,7 @@ import { latestRelease } from "@/data/release";
 import { site } from "@/data/site";
 import { type Locale, localeMeta, localePath } from "@/i18n/config";
 import { technologies, technologyDate } from "@/data/technologies";
+import { pressItems } from "@/data/press";
 import { getDictionary, getGameContent, getTechCopy } from "@/i18n";
 
 /**
@@ -213,6 +214,51 @@ export function techArticleSchema(locale: Locale, slug: string) {
     isPartOf: { "@id": `${site.url}/#website` },
     mainEntityOfPage: { "@type": "WebPage", "@id": url },
     proficiencyLevel: "Expert",
+  };
+}
+
+/**
+ * The press page: the outside publications it lists, each with the headline,
+ * outlet, author, date and language the page shows. The publications are
+ * about the emulator, so each names it as its subject.
+ */
+export function pressSchema(locale: Locale) {
+  const t = getDictionary(locale);
+  const url = absolute(localePath(locale, "/press"));
+  return {
+    "@context": "https://schema.org",
+    "@type": "CollectionPage",
+    "@id": url,
+    url,
+    name: t.seo.press.title,
+    description: t.seo.press.description,
+    inLanguage: localeMeta[locale].htmlLang,
+    isPartOf: { "@id": `${site.url}/#website` },
+    about: { "@id": `${site.url}/#software` },
+    mainEntity: {
+      "@type": "ItemList",
+      numberOfItems: pressItems.length,
+      itemListOrder: "https://schema.org/ItemListOrderDescending",
+      itemListElement: pressItems.map((item, index) => ({
+        "@type": "ListItem",
+        position: index + 1,
+        item: {
+          "@type": item.kind === "forum" ? "DiscussionForumPosting" : "Article",
+          headline: item.headline,
+          url: item.url,
+          inLanguage: item.language,
+          datePublished: item.publishedAt,
+          ...(item.updatedAt ? { dateModified: item.updatedAt } : {}),
+          author: { "@type": "Person", name: item.author },
+          publisher: {
+            "@type": "Organization",
+            name: item.outlet,
+            url: item.outletUrl,
+          },
+          about: { "@id": `${site.url}/#software` },
+        },
+      })),
+    },
   };
 }
 

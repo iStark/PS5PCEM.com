@@ -2,6 +2,19 @@ import type { Content } from "./en";
 
 const de: Content = {
   games: {
+    "gothic-ii-complete-classic": {
+      "status": "Intro und Menüs",
+      "headline": "Gothic II startet mit Vulkan und zeigt das Intro in Farbe",
+      "summary": "PPSA26050 v01.000.000 · Der Loader löst alle 1.305 Importe auf. Vulkan verwendet den Shader des Spiels, damit Farbe und Helligkeit an jedem Bildpunkt übereinstimmen.",
+      "strengths": [
+        "Beide Logos und das Intro eines neuen Spiels laufen ohne das verkleinerte Doppelbild oben links."
+      ],
+      "limits": [
+        "Im ersten Gespräch mit Xardas erscheint nur Text auf dunklem Hintergrund. Die 3D-Szene fehlt. Das Gameplay ist noch ungeprüft."
+      ],
+      "performance": "Windows · RTX 3070 Ti · 1080p · Vulkan",
+      "imageAlt": "Eine Gruppe am Lagerfeuer unter einem großen Felsen im Intro"
+    },
     "record-of-lodoss-war": {
       "status": "Playable · Completable",
       "headline": "Nach der Audiokorrektur startet das Spiel mit Vulkan bis ins Labyrinth",
@@ -706,6 +719,11 @@ const de: Content = {
       "title": "Steuerung bestätigt: Grafikfixes und zwei neue Aufnahmen",
       "summary": "RG16F-DCC-Löschwerte und korrigierte Cache-Zuständigkeit erhalten vorbereitete Texturen. Der Betreuer meldet korrigierte Grafik nach dem Neustart. Das neue Intro erreicht 8,87 FPS über 266 Frames in 30 Sekunden; die früheren 6,97 FPS stammen aus einer anderen Spielszene. Native GPU-Prüfungen und 64 Überschreibkonfigurationen bestehen. Die geprüften Intro-Frames melden keine Fehler oder unaufgelösten Ressourcen; die erneute Prüfung der Absturzstelle steht aus. Eine spätere Aufnahme der Zwischensequenz zeigt weiterhin fleckige Oberflächen und Farbartefakte; die Grafik ist noch nicht vollständig korrigiert.",
       "imageAlt": "ASTRO BOT-Weltraumintro mit Planet und Asteroiden nach den Grafikfixes"
+    },
+    "gothic-ii-vulkan-20261215": {
+      "title": "Gothic II startet mit Vulkan und zeigt das Intro in Farbe",
+      "summary": "Beide Logos und das Intro eines neuen Spiels laufen ohne das verkleinerte Doppelbild oben links. Im ersten Gespräch mit Xardas erscheint nur Text auf dunklem Hintergrund. Die 3D-Szene fehlt. Das Gameplay ist noch ungeprüft.",
+      "imageAlt": "Eine Gruppe am Lagerfeuer unter einem großen Felsen im Intro"
     },
     "record-of-lodoss-war-vulkan-20261213": {
       "title": "Nach der Audiokorrektur startet das Spiel mit Vulkan bis ins Labyrinth",

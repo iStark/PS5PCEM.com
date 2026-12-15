@@ -17,6 +17,7 @@ import MediaPage from "@/app/[locale]/media/page";
 import ExtractPage from "@/app/[locale]/extract/page";
 import LauncherPage from "@/app/[locale]/launcher/page";
 import LanguagesPage from "@/app/[locale]/languages/page";
+import PressPage from "@/app/[locale]/press/page";
 import GamePage from "@/app/[locale]/games/[slug]/page";
 import { SiteHeader } from "@/components/SiteHeader";
 import { SiteFooter } from "@/components/SiteFooter";
@@ -26,6 +27,7 @@ import { compatibility, countByTier } from "@/data/compatibility";
 import { historyFor } from "@/data/history";
 import { subsystems } from "@/data/subsystems";
 import { graphicsApis } from "@/data/graphics";
+import { pressItems } from "@/data/press";
 import {
   commitUrl,
   launcherEnvironment,
@@ -552,6 +554,56 @@ describe("languages page", () => {
   });
 });
 
+describe("press page", () => {
+  it("links every headline to the original, tagged with its own language", async () => {
+    await renderPage(PressPage);
+    for (const item of pressItems) {
+      const link = screen.getByRole("link", { name: item.headline });
+      expect(link).toHaveAttribute("href", item.url);
+      expect(link).toHaveAttribute("lang", item.language);
+      expect(link).toHaveAttribute("target", "_blank");
+    }
+  });
+
+  it("leads with coverage written in the reader's language", async () => {
+    await renderPage(PressPage, "fr");
+    const p = getDictionary("fr").press;
+    const own = screen
+      .getByRole("heading", { level: 2, name: p.ownHeading })
+      .closest("section") as HTMLElement;
+    const other = screen
+      .getByRole("heading", { level: 2, name: p.otherHeading })
+      .closest("section") as HTMLElement;
+
+    for (const item of pressItems) {
+      const [inside, outside] = item.language === "fr" ? [own, other] : [other, own];
+      expect(within(inside).getByRole("link", { name: item.headline })).toBeInTheDocument();
+      expect(within(outside).queryByRole("link", { name: item.headline })).toBeNull();
+    }
+  });
+
+  it("says so when nothing is written in the reader's language yet", async () => {
+    await renderPage(PressPage, "ru");
+    const p = getDictionary("ru").press;
+    expect(screen.getByText(p.ownEmptyTitle)).toBeInTheDocument();
+    expect(screen.getAllByRole("article")).toHaveLength(pressItems.length);
+  });
+
+  it("credits republished copies and the outlets' own words", async () => {
+    await renderPage(PressPage);
+    for (const item of pressItems) {
+      if (item.syndicated) {
+        expect(
+          screen.getByRole("link", { name: item.syndicated.outlet }),
+        ).toHaveAttribute("href", item.syndicated.url);
+      }
+      if (item.quote) {
+        expect(screen.getByText(item.quote)).toHaveAttribute("lang", item.language);
+      }
+    }
+  });
+});
+
 describe("site chrome", () => {
   it("marks the current page in the navigation", () => {
     render(<SiteHeader locale="en" />);
@@ -597,6 +649,13 @@ describe("site chrome", () => {
     expect(
       screen.getAllByRole("link", { name: ru.nav.compatibility })[0],
     ).toHaveAttribute("href", "/ru/compatibility");
+  });
+
+  it("links the press page from the footer", () => {
+    render(<SiteFooter locale="ru" />);
+    expect(
+      screen.getByRole("link", { name: getDictionary("ru").nav.press }),
+    ).toHaveAttribute("href", "/ru/press");
   });
 
   it("carries the license and non-affiliation notice in the footer", () => {

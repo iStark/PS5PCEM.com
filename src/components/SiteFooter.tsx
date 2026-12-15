@@ -15,6 +15,7 @@ export function SiteFooter({ locale }: { locale: Locale }) {
     { href: "/status", label: t.nav.status },
     { href: "/tech", label: t.nav.tech },
     { href: "/media", label: t.nav.media },
+    { href: "/press", label: t.nav.press },
     { href: "/extract", label: t.nav.extract },
   ];
 

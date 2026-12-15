@@ -25,6 +25,7 @@ describe("compatibility dataset", () => {
   it("covers every title listed in project-status.md", () => {
     expect(compatibility.map((entry) => entry.title).sort()).toEqual(
       [
+        "Gothic II Complete Classic",
         "ASTRO BOT",
         "Record of Lodoss War -Deedlit in Wonder Labyrinth-",
         "Severed Steel",
@@ -101,6 +102,7 @@ describe("compatibility dataset", () => {
 
   it("keeps titles with unverified gameplay short of playable", () => {
     for (const slug of [
+      "gothic-ii-complete-classic",
       "pac-man-world-re-pac",
       "medieval-dynasty",
       "oxide-room-104",
@@ -117,7 +119,7 @@ describe("compatibility dataset", () => {
   it("attributes every measurement to the documented test host", () => {
     expect(compatibilityMeta.host).toBe("NVIDIA GeForce RTX 3070 Ti");
     expect(compatibilityMeta.testedOnRelease).toBe("0.3.2");
-    expect(compatibilityMeta.confirmedOn).toBe("2026-12-13");
+    expect(compatibilityMeta.confirmedOn).toBe("2026-12-15");
   });
 
   it("gives every entry a unique slug and a known tier", () => {
@@ -200,7 +202,7 @@ describe("test history", () => {
 
   it("attributes report changes to the release containing them", () => {
     for (const [id, release] of [
-      ["record-of-lodoss-war-vulkan-20261213", null],
+      ["gothic-ii-vulkan-20261215", null],      ["record-of-lodoss-war-vulkan-20261213", null],
       ["severed-steel-vulkan-20261213", null],
       ["raiden-iv-release-20261212", "v0.3.7"],
       ["bhh-startup", "v0.3.3"],
@@ -269,7 +271,7 @@ describe("test history", () => {
     ]) {
       expect(history.find((run) => run.id === id)?.release, id ?? "").toBe(release);
     }
-    expect(history.filter((run) => run.release === null)).toHaveLength(64);
+    expect(history.filter((run) => run.release === null)).toHaveLength(65);
   });
 
   it("references captures that exist in public/", () => {

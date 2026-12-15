@@ -4,6 +4,7 @@ import {
   breadcrumbSchema,
   compatibilityListSchema,
   gameReportSchema,
+  pressSchema,
   softwareSchema,
   techArticleSchema,
   techIndexSchema,
@@ -105,6 +106,7 @@ describe("page metadata", () => {
     { path: "/extract", key: "extract" },
     { path: "/launcher", key: "launcher" },
     { path: "/languages", key: "languages" },
+    { path: "/press", key: "press" },
   ] as const;
 
   it("gives every page in every language a canonical and a full hreflang set", () => {
@@ -316,6 +318,7 @@ describe("structured data", () => {
       gameReportSchema("en", "pistol-whip"),
       techIndexSchema("en"),
       techArticleSchema("en", "hle"),
+      pressSchema("en"),
     ];
     for (const schema of schemas) {
       const json = JSON.stringify(schema);
@@ -328,7 +331,7 @@ describe("structured data", () => {
 
 describe("sitemap", () => {
   const entries = sitemap();
-  const pagesPerLocale = 9 + technologies.length + compatibility.length;
+  const pagesPerLocale = 10 + technologies.length + compatibility.length;
 
   it("covers every page in every language", () => {
     expect(entries).toHaveLength(pagesPerLocale * locales.length);

@@ -68,6 +68,10 @@ const fr: Dictionary = {
       title: "Langues prises en charge — lanceur et site PS5PCEM",
       description: "PS5PCEM parle douze langues dans le lanceur et sur ce site : anglais, russe, allemand, français, chinois, espagnol, arabe, portugais, turc, japonais, hindi et coréen.",
     },
+    press: {
+      title: "PS5PCEM dans la presse — articles, guides et annonces de versions",
+      description: "Articles, guides et annonces de versions qui citent PS5PCEM, chacun dans sa langue d’origine, avec le média, l’auteur, la date et un lien vers l’original.",
+    },
   },
 
   nav: {
@@ -81,6 +85,7 @@ const fr: Dictionary = {
     games: "Jeux",
     launcher: "Lanceur",
     languages: "Langues",
+    press: "Presse",
   },
 
   tiers: {
@@ -485,6 +490,45 @@ const fr: Dictionary = {
     reportBody: "Les traductions en turc, japonais, hindi et coréen sont nouvelles. Signalez les formulations maladroites via les issues GitHub, avec une capture d'écran et la phrase qui sonne faux.",
     reportCta: "Ouvrir une issue",
     launcherCta: "À propos du lanceur",
+  },
+
+  press: {
+    eyebrow: "Presse",
+    heading: "PS5PCEM dans la presse",
+    lead: "Articles, guides et annonces de versions qui nomment PS5PCEM. Chaque titre reste dans sa langue de publication et renvoie à l’original ; les résumés sont les nôtres, les citations sont les mots des médias eux-mêmes.",
+    statPublications: "Publications",
+    statOutlets: "Médias",
+    statLanguages: "Langues",
+    statFirst: "Première mention",
+    ownHeading: "En français",
+    ownLead: "Les articles en français, du plus récent au plus ancien.",
+    ownEmptyTitle: "Rien en français pour l’instant",
+    ownEmptyBody: "Aucun média francophone n’a encore écrit sur PS5PCEM. Les publications dans d’autres langues sont listées ci-dessous.",
+    otherHeading: "Dans d’autres langues",
+    otherLead: "Regroupées par langue de rédaction, des plus récentes aux plus anciennes.",
+    byline: "par {author}",
+    updated: "mis à jour le {date}",
+    alsoOn: "Également publié sur {outlet}.",
+    issueTitle: "Vous avez écrit sur PS5PCEM ?",
+    issueBody: "Envoyez le lien via {link} : la publication sera ajoutée ici, dans la section de sa langue. Seuls les articles qui nomment PS5PCEM sont listés, et chaque entrée renvoie à l’original au lieu de le recopier.",
+    issueLink: "les issues GitHub",
+    kinds: {
+      news: "Annonce de version",
+      article: "Article",
+      guide: "Guide",
+      forum: "Annonce sur forum",
+    },
+    items: {
+      emuFrance035: "Sur la version {version} : paquets Linux natifs (.deb, .rpm, pacman et AppImage), vibrations et barre lumineuse DualSense et DualShock 4 sous Windows, corrections audio et 15 jeux documentés en plus.",
+      emuFrance034: "Sur la version {version} : correction des jeux qui ne démarraient pas depuis les versions installées, rendu des polices, prise en charge élargie des shaders RDNA2 et sortie 1920×1080 SDR par défaut.",
+      gadgetReview: "Sur une affirmation non vérifiée publiée sur Reddit à propos des progrès de l’émulation PS5. L’article cite la documentation de PS5PCEM comme point de repère : certains jeux atteignent le gameplay, mais les résultats varient encore selon le jeu et le matériel.",
+      emuFrance033: "Sur la version {version} : Subnautica: Below Zero atteint une scène jouable, on peut marcher et conduire dans GTA III, Little Nightmares atteint sa scène d’ouverture, avec des corrections de rendu et de sauvegarde.",
+      emuFrance032: "Sur la version {version} : davantage de jeux confirmés jouables, le son des cinématiques et des scènes 3D plus avancées dans Ghost of Yōtei, la compilation parallèle des shaders et l’extracteur de paquets livré avec le lanceur.",
+      emuFrance031: "Sur la version {version} : plantage corrigé sur les processeurs sans AVX-512, Ghost of Yōtei affiche une scène 3D complète à 0,6 FPS, Dreaming Sarah se termine à 60 FPS, le lanceur vérifie Vulkan.",
+      emuFrance030: "Sur la version {version} : quatre jeux terminables, le lanceur en huit langues dont l’arabe de droite à gauche, et la lecture continue de l’introduction de Ghost of Yōtei.",
+      heldGames: "Un guide pour distinguer les vrais émulateurs PS5 des sites frauduleux. PS5PCEM y est décrit comme un véritable émulateur à un stade très précoce, écrit en Zig et sous GPL ; Terminator 2D, Jets 'n' Guns 2, Asterix & Obelix et The Precinct atteignent le gameplay.",
+      emuTalk: "Annonce sur le forum de la sortie de la version {version}, avec captures d’écran et liens vers le dépôt et l’état de compatibilité.",
+    },
   },
 
   footer: {

@@ -2,6 +2,19 @@ import type { Content } from "./en";
 
 const zh: Content = {
   games: {
+    "gothic-ii-complete-classic": {
+      "status": "片头与菜单",
+      "headline": "《哥特王朝 II》现可通过 Vulkan 启动，片头色彩恢复正常",
+      "summary": "PPSA26050 v01.000.000 · 加载器已解析全部 1,305 个导入项。Vulkan 使用游戏自身的着色器，让每个像素的色度与亮度准确对齐。",
+      "strengths": [
+        "两个标志动画和新游戏开场影片的左上角都不再出现缩小的重影。"
+      ],
+      "limits": [
+        "与 Xardas 的首次对话只显示深色背景和文字。3D 场景尚未显示，实际游玩仍待验证。"
+      ],
+      "performance": "Windows · RTX 3070 Ti · 1080p · Vulkan",
+      "imageAlt": "开场影片中，一群人在巨石下围着篝火"
+    },
     "record-of-lodoss-war": {
       "status": "Playable · Completable",
       "headline": "修复音频启动问题后，使用 Vulkan 可以进入迷宫",
@@ -687,6 +700,11 @@ const zh: Content = {
       "title": "确认角色控制、修复画面并添加两张新截图",
       "summary": "RG16F DCC 清除和缓存所有权修复保护了已准备好的纹理。维护者反馈重启后画面已改善。新开场动画在30秒内呈现266帧，平均8.87 FPS；此前的6.97 FPS来自另一游戏场景。原生GPU测试和64种覆写配置均通过。所检查开场帧的错误和未解析资源计数均为零；同一坠落地点仍待复查。 后续过场截图仍有表面斑块和颜色异常，图形问题尚未完全修复。",
       "imageAlt": "画面修复后可见行星和小行星的 ASTRO BOT 太空开场"
+    },
+    "gothic-ii-vulkan-20261215": {
+      "title": "《哥特王朝 II》现可通过 Vulkan 启动，片头色彩恢复正常",
+      "summary": "两个标志动画和新游戏开场影片的左上角都不再出现缩小的重影。 与 Xardas 的首次对话只显示深色背景和文字。3D 场景尚未显示，实际游玩仍待验证。",
+      "imageAlt": "开场影片中，一群人在巨石下围着篝火"
     },
     "record-of-lodoss-war-vulkan-20261213": {
       "title": "修复音频启动问题后，使用 Vulkan 可以进入迷宫",

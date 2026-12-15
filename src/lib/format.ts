@@ -42,6 +42,19 @@ export function formatDate(iso: string, locale: Locale = "en"): string {
   }).format(date);
 }
 
+/**
+ * A language's name as a reader of `reader` would write it: languageName("ru",
+ * "fr") === "французский". With no reader, the language names itself.
+ */
+export function languageName(tag: string, reader?: Locale): string {
+  const own = reader ? localeMeta[reader].htmlLang : tag;
+  try {
+    return new Intl.DisplayNames([own], { type: "language" }).of(tag) ?? tag;
+  } catch {
+    return tag;
+  }
+}
+
 /** Shortens a SHA-256 digest for display while keeping both ends verifiable. */
 export function shortHash(hash: string, visible = 10): string {
   if (hash.length <= visible * 2 + 1) {

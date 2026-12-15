@@ -8,6 +8,7 @@ import {
 import { allHistory, historyFor } from "@/data/history";
 import { latestRelease } from "@/data/release";
 import { launcherDevelopmentCommit } from "@/data/launcher";
+import { pressLastModified } from "@/data/press";
 import { site } from "@/data/site";
 import {
   defaultLocale,
@@ -49,6 +50,7 @@ const staticPages: Page[] = [
   },
   { path: "/launcher", lastModified: launcherDevelopmentCommit.date, priority: 0.7 },
   { path: "/languages", lastModified: launcherDevelopmentCommit.date, priority: 0.5 },
+  { path: "/press", lastModified: pressLastModified, priority: 0.5 },
 ];
 
 const techPages: Page[] = technologies.map((entry) => ({

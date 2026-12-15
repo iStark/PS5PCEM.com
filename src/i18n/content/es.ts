@@ -2,6 +2,19 @@ import type { Content } from "./en";
 
 const es: Content = {
   games: {
+    "gothic-ii-complete-classic": {
+      "status": "Introducción y menús",
+      "headline": "Gothic II arranca con Vulkan y recupera el color de la introducción",
+      "summary": "PPSA26050 v01.000.000 · El cargador resuelve las 1305 importaciones. Vulkan usa el sombreador del juego para alinear el color y el brillo en cada píxel.",
+      "strengths": [
+        "Los dos logotipos y la cinemática de una partida nueva se ven sin la copia en miniatura de la esquina superior izquierda."
+      ],
+      "limits": [
+        "El primer diálogo con Xardas muestra texto sobre un fondo oscuro. Falta la escena 3D y queda por comprobar la jugabilidad."
+      ],
+      "performance": "Windows · RTX 3070 Ti · 1080p · Vulkan",
+      "imageAlt": "Un grupo alrededor de una hoguera bajo una gran roca en la cinemática inicial"
+    },
     "record-of-lodoss-war": {
       "status": "Playable · Completable",
       "headline": "El juego llega al laberinto con Vulkan tras corregir el inicio del audio",
@@ -706,6 +719,11 @@ const es: Content = {
       "title": "Control confirmado, arreglos gráficos y dos capturas nuevas",
       "summary": "Los borrados RG16F DCC y el arreglo de propiedad del caché conservan las texturas preparadas. El responsable informa de gráficos corregidos tras reiniciar. La introducción alcanza 8,87 FPS en 266 fotogramas durante 30 segundos; los anteriores 6,97 FPS corresponden a otra escena. Pasan las pruebas GPU nativas y 64 configuraciones de sobrescritura. Los contadores de errores y recursos sin resolver están a cero en los fotogramas examinados; sigue pendiente revisar de nuevo el lugar del accidente. Una captura posterior de la cinemática aún muestra superficies con manchas y artefactos de color; los gráficos no están totalmente corregidos.",
       "imageAlt": "Introducción espacial de ASTRO BOT con planeta y asteroides tras los arreglos gráficos"
+    },
+    "gothic-ii-vulkan-20261215": {
+      "title": "Gothic II arranca con Vulkan y recupera el color de la introducción",
+      "summary": "Los dos logotipos y la cinemática de una partida nueva se ven sin la copia en miniatura de la esquina superior izquierda. El primer diálogo con Xardas muestra texto sobre un fondo oscuro. Falta la escena 3D y queda por comprobar la jugabilidad.",
+      "imageAlt": "Un grupo alrededor de una hoguera bajo una gran roca en la cinemática inicial"
     },
     "record-of-lodoss-war-vulkan-20261213": {
       "title": "El juego llega al laberinto con Vulkan tras corregir el inicio del audio",

@@ -68,6 +68,10 @@ const zh: Dictionary = {
       title: "支持的语言 — PS5PCEM 启动器与网站",
       description: "PS5PCEM 的启动器和本网站支持十二种语言：英语、俄语、德语、法语、中文、西班牙语、阿拉伯语、葡萄牙语、土耳其语、日语、印地语和韩语。",
     },
+    press: {
+      title: "PS5PCEM 媒体报道 — 文章、指南与版本新闻",
+      description: "点名提及 PS5PCEM 的文章、指南和版本新闻，每篇都保留原文语言，并注明媒体、作者、日期和原文链接。",
+    },
   },
 
   nav: {
@@ -81,6 +85,7 @@ const zh: Dictionary = {
     games: "游戏",
     launcher: "启动器",
     languages: "语言",
+    press: "媒体报道",
   },
 
   tiers: {
@@ -481,6 +486,45 @@ const zh: Dictionary = {
     reportBody: "土耳其语、日语、印地语和韩语翻译是新加入的。请通过 GitHub issues 报告措辞问题，并附上截图和读起来不对的文字。",
     reportCta: "提交 issue",
     launcherCta: "了解启动器",
+  },
+
+  press: {
+    eyebrow: "媒体",
+    heading: "媒体上的 PS5PCEM",
+    lead: "点名提及 PS5PCEM 的文章、指南和版本新闻。标题保留发表时的语言并链接到原文；简短摘要由我们撰写，引文为媒体原话。",
+    statPublications: "报道",
+    statOutlets: "媒体",
+    statLanguages: "语言",
+    statFirst: "首次提及",
+    ownHeading: "中文报道",
+    ownLead: "以中文撰写的报道，由新到旧排列。",
+    ownEmptyTitle: "暂无中文报道",
+    ownEmptyBody: "目前还没有中文媒体报道 PS5PCEM。下方列出其他语言的报道。",
+    otherHeading: "其他语言",
+    otherLead: "按撰写语言分组，由新到旧排列。",
+    byline: "作者：{author}",
+    updated: "更新于 {date}",
+    alsoOn: "亦刊载于 {outlet}。",
+    issueTitle: "写过 PS5PCEM？",
+    issueBody: "请通过 {link} 发送链接，我们会把它添加到对应语言的分组中。这里只收录点名提及 PS5PCEM 的内容，每条都链接到原文，而不是转载全文。",
+    issueLink: "GitHub issues",
+    kinds: {
+      news: "版本新闻",
+      article: "文章",
+      guide: "指南",
+      forum: "论坛新闻",
+    },
+    items: {
+      emuFrance035: "介绍 {version}：原生 Linux 软件包（.deb、.rpm、pacman 和 AppImage），Windows 上 DualSense 与 DualShock 4 的振动和灯条，音频修复，以及新记录的 15 款游戏。",
+      emuFrance034: "介绍 {version}：修复了从安装版启动时游戏无法运行的问题，加入字体渲染，扩展 RDNA2 着色器支持，并将默认输出设为 1920×1080 SDR。",
+      gadgetReview: "报道 Reddit 上一条未经证实的 PS5 模拟进度说法，并以 PS5PCEM 的文档作为参照：部分游戏已能进入游戏流程，但结果仍取决于游戏和硬件。",
+      emuFrance033: "介绍 {version}：Subnautica: Below Zero 进入可玩场景，GTA III 可以行走和驾驶，Little Nightmares 进入开场场景，另有渲染和存档修复。",
+      emuFrance032: "介绍 {version}：更多确认可玩的游戏，Ghost of Yōtei 的过场音频和后续 3D 场景，并行着色器编译，以及随启动器附带的包提取工具。",
+      emuFrance031: "介绍 {version}：修复了在不支持 AVX-512 的 CPU 上启动崩溃的问题，Ghost of Yōtei 以 0.6 FPS 渲染完整 3D 场景，Dreaming Sarah 可以 60 FPS 通关，启动器会检查 Vulkan。",
+      emuFrance030: "介绍 {version}：四款游戏可以通关，启动器支持八种语言（包括从右到左的阿拉伯语），Ghost of Yōtei 开场动画可连续播放。",
+      heldGames: "一篇教人分辨真正的 PS5 模拟器与诈骗网站的指南。文中称 PS5PCEM 是处于非常早期阶段的真正模拟器，使用 Zig 编写、采用 GPL 许可；Terminator 2D、Jets 'n' Guns 2、Asterix & Obelix 和 The Precinct 可进入游戏流程。",
+      emuTalk: "论坛发布的 {version} 发布消息，附有截图以及仓库和兼容性状态的链接。",
+    },
   },
 
   footer: {

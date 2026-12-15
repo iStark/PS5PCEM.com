@@ -74,6 +74,10 @@ const en = {
       description:
         "PS5PCEM speaks twelve languages in the launcher and on this site: English, Russian, German, French, Chinese, Spanish, Arabic, Portuguese, Turkish, Japanese, Hindi and Korean.",
     },
+    press: {
+      title: "PS5PCEM in the press — articles, guides and release news",
+      description: "Articles, guides and release news that mention PS5PCEM by name, each listed in the language it was written in, with outlet, author, date and a link to the original.",
+    },
   },
 
   nav: {
@@ -87,6 +91,7 @@ const en = {
     games: "Titles",
     launcher: "Launcher",
     languages: "Languages",
+    press: "Press",
   },
 
   tiers: {
@@ -517,6 +522,45 @@ const en = {
       "The Turkish, Japanese, Hindi and Korean translations are new. Report wording problems through GitHub issues, with a screenshot and the phrase that reads wrong.",
     reportCta: "Open an issue",
     launcherCta: "About the launcher",
+  },
+
+  press: {
+    eyebrow: "Press",
+    heading: "PS5PCEM in the press",
+    lead: "Articles, guides and release news that name PS5PCEM. Each headline stays in the language it was published in and links to the original; the short summaries are ours, the quotes are the outlets' own words.",
+    statPublications: "Publications",
+    statOutlets: "Outlets",
+    statLanguages: "Languages",
+    statFirst: "First mention",
+    ownHeading: "In English",
+    ownLead: "Coverage written in English, newest first.",
+    ownEmptyTitle: "Nothing in English yet",
+    ownEmptyBody: "No outlet has written about PS5PCEM in English so far. Coverage in other languages is listed below.",
+    otherHeading: "In other languages",
+    otherLead: "Grouped by the language each piece was written in, newest first.",
+    byline: "by {author}",
+    updated: "updated {date}",
+    alsoOn: "Also published on {outlet}.",
+    issueTitle: "Wrote about PS5PCEM?",
+    issueBody: "Send the link through {link} and it will be added here under the language it was written in. Only pieces that name PS5PCEM are listed, and every entry links to the original rather than copying it.",
+    issueLink: "GitHub issues",
+    kinds: {
+      news: "Release news",
+      article: "Article",
+      guide: "Guide",
+      forum: "Forum news",
+    },
+    items: {
+      emuFrance035: "Covers {version}: native Linux packages (.deb, .rpm, pacman and AppImage), DualSense and DualShock 4 vibration and light bar on Windows, audio fixes and 15 newly documented games.",
+      emuFrance034: "Covers {version}: the fix for games that would not start from installed packages, font rendering, wider RDNA2 shader support and 1920×1080 SDR as the default output.",
+      gadgetReview: "On an unverified Reddit claim about PS5 emulation progress. It cites PS5PCEM's documentation as a calibration point: some titles reach gameplay, while results still vary by game and hardware.",
+      emuFrance033: "Covers {version}: Subnautica: Below Zero reaches a playable scene, GTA III lets you walk and drive, Little Nightmares reaches its opening scene, plus rendering and save fixes.",
+      emuFrance032: "Covers {version}: more confirmed playable titles, movie audio and later 3D scenes in Ghost of Yōtei, parallel shader compilation and the package extractor bundled with the launcher.",
+      emuFrance031: "Covers {version}: the launch crash on CPUs without AVX-512 fixed, Ghost of Yōtei rendering a full 3D scene at 0.6 FPS, Dreaming Sarah completable at 60 FPS, and Vulkan checks in the launcher.",
+      emuFrance030: "Covers {version}: four titles completable, the launcher in eight languages including right-to-left Arabic, and continuous playback of the Ghost of Yōtei intro.",
+      heldGames: "A guide to telling real PS5 emulators from scam sites. It calls PS5PCEM a genuine emulator at a very early stage, written in Zig and GPL-licensed, with Terminator 2D, Jets 'n' Guns 2, Asterix & Obelix and The Precinct reaching gameplay.",
+      emuTalk: "Forum news post announcing {version}, with screenshots and links to the repository and the compatibility status.",
+    },
   },
 
   footer: {

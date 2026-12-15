@@ -62,6 +62,10 @@ const ja: Dictionary = {
       title: "対応言語 — PS5PCEM ランチャーとウェブサイト",
       description: "PS5PCEM はランチャーとこのサイトで 12 言語に対応しています。英語、ロシア語、ドイツ語、フランス語、中国語、スペイン語、アラビア語、ポルトガル語、トルコ語、日本語、ヒンディー語、韓国語。",
     },
+    press: {
+      title: "PS5PCEM のメディア掲載 — 記事・ガイド・リリースニュース",
+      description: "PS5PCEM の名前を挙げた記事、ガイド、リリースニュースを、それぞれ原文の言語のまま、媒体・著者・日付・元記事へのリンク付きで掲載しています。",
+    },
   },
 
   nav: {
@@ -75,6 +79,7 @@ const ja: Dictionary = {
     games: "タイトル",
     launcher: "ランチャー",
     languages: "言語",
+    press: "メディア掲載",
   },
 
   tiers: {
@@ -452,6 +457,45 @@ const ja: Dictionary = {
     reportBody: "トルコ語、日本語、ヒンディー語、韓国語の翻訳は新しく追加したものです。表現の問題は、スクリーンショットとおかしいと感じた文言を添えて GitHub issues で報告してください。",
     reportCta: "issue を作成",
     launcherCta: "ランチャーについて",
+  },
+
+  press: {
+    eyebrow: "プレス",
+    heading: "メディアに取り上げられた PS5PCEM",
+    lead: "PS5PCEM の名前を挙げた記事、ガイド、リリースニュースです。見出しは掲載時の言語のまま元記事にリンクしています。短い要約は当サイトによるもので、引用は各媒体の原文です。",
+    statPublications: "掲載数",
+    statOutlets: "媒体数",
+    statLanguages: "言語数",
+    statFirst: "初掲載",
+    ownHeading: "日本語の掲載",
+    ownLead: "日本語で書かれた記事を新しい順に掲載します。",
+    ownEmptyTitle: "日本語の記事はまだありません",
+    ownEmptyBody: "これまでに PS5PCEM を取り上げた日本語の媒体はありません。他の言語の記事を下に掲載しています。",
+    otherHeading: "他の言語",
+    otherLead: "書かれた言語ごとにまとめ、新しい順に並べています。",
+    byline: "著者: {author}",
+    updated: "{date} 更新",
+    alsoOn: "{outlet} にも掲載されています。",
+    issueTitle: "PS5PCEM について書きましたか？",
+    issueBody: "{link} からリンクを送ってください。その言語のセクションに追加します。掲載するのは PS5PCEM の名前を挙げた記事だけで、本文を転載せず元記事にリンクします。",
+    issueLink: "GitHub issues",
+    kinds: {
+      news: "リリースニュース",
+      article: "記事",
+      guide: "ガイド",
+      forum: "フォーラムのお知らせ",
+    },
+    items: {
+      emuFrance035: "{version} について：ネイティブ Linux パッケージ（.deb、.rpm、pacman、AppImage）、Windows での DualSense と DualShock 4 の振動とライトバー、音声の修正、新たに記録された 15 タイトル。",
+      emuFrance034: "{version} について：インストール版からゲームが起動しない不具合の修正、フォント描画、RDNA2 シェーダー対応の拡充、既定出力の 1920×1080 SDR 化。",
+      gadgetReview: "PS5 エミュレーションの進捗に関する Reddit の未検証の主張を扱った記事。PS5PCEM のドキュメントを目安として引用し、一部のタイトルはゲームプレイに到達するものの、結果はまだゲームとハードウェアによって異なると伝えています。",
+      emuFrance033: "{version} について：Subnautica: Below Zero がプレイ可能なシーンに到達、GTA III で歩行と運転が可能に、Little Nightmares がオープニングシーンに到達。描画とセーブの修正も含まれます。",
+      emuFrance032: "{version} について：プレイ可能と確認されたタイトルの増加、Ghost of Yōtei のムービー音声とその後の 3D シーン、シェーダーの並列コンパイル、ランチャーに同梱されたパッケージ展開ツール。",
+      emuFrance031: "{version} について：AVX-512 非対応 CPU での起動時クラッシュを修正、Ghost of Yōtei が完全な 3D シーンを 0.6 FPS で描画、Dreaming Sarah が 60 FPS でクリア可能に、ランチャーが Vulkan を確認。",
+      emuFrance030: "{version} について：4 タイトルがクリア可能に、右から左に書くアラビア語を含む 8 言語対応のランチャー、Ghost of Yōtei のイントロの連続再生。",
+      heldGames: "本物の PS5 エミュレーターと詐欺サイトを見分けるためのガイド。PS5PCEM を、Zig で書かれ GPL でライセンスされた、ごく初期段階の本物のエミュレーターと紹介し、Terminator 2D、Jets 'n' Guns 2、Asterix & Obelix、The Precinct がゲームプレイに到達すると伝えています。",
+      emuTalk: "{version} のリリースを告知するフォーラム投稿。スクリーンショットと、リポジトリおよび互換性ステータスへのリンク付き。",
+    },
   },
 
   footer: {

@@ -75,8 +75,8 @@ date — rather than from the build clock.
 
 ## Pages
 
-Each locale includes 9 general pages, 32 technology articles and 35 game
-pages. The site prerenders 912 pages across 12 languages.
+Each locale includes 10 general pages, 32 technology articles and 36 game
+pages. The site prerenders 936 pages across 12 languages.
 
 | Route | Contents |
 |---|---|
@@ -91,6 +91,7 @@ pages. The site prerenders 912 pages across 12 languages.
 | `/[locale]/extract` | PKG extractor: debug packages, launcher button, what is and is not unpacked |
 | `/[locale]/launcher` | The launcher's four pages, what happens on Launch game, the Vulkan / DirectX 12 choice, the environment it passes to `game-run`, where settings and saves live, the Linux GTK version, and its release timeline |
 | `/[locale]/languages` | The twelve interface languages: launcher ID, the release each arrived in, text direction, how to switch, and the site URL for each |
+| `/[locale]/press` | Publications that name PS5PCEM, each headline in its original language and linked to the source. Coverage in the page's own language comes first; the rest is grouped by language |
 
 ## Where the content comes from
 
@@ -106,6 +107,7 @@ repository's own documentation, and the test suite pins them to it:
 | `src/data/extractor.ts` | `zig-out/bin/pkgextractor.exe` behaviour |
 | `src/data/launcher.ts` | `src/launcher_common.zig`, `src/launcher.zig`, `src/launcher_linux.zig` and `docs/release-notes/*.md` — languages and their IDs, settings, environment variables, timeline |
 | `src/data/graphics.ts` | `src/graphics_api.zig`, `src/game_run.zig` and `docs/architecture/d3d12.md` — the two renderers, their `PS5_GRAPHICS_API` values and platforms |
+| `src/data/press.ts` | The publications themselves, each checked against the original page — outlet, headline as published, language, author and date; summaries live in `press.items` in each dictionary |
 | `src/data/technologies.ts` | `docs/architecture/*.md` and `docs/implementation-status.md` — one entry per technology article, with its own `updated` date when it is newer than the shared audit |
 | `public/images/` | `docs/images/` |
 

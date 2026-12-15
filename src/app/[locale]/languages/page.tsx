@@ -20,6 +20,7 @@ import {
 import { format, getDictionary } from "@/i18n";
 import { ButtonLink, Notice, SectionHeading } from "@/components/ui";
 import { JsonLd } from "@/components/JsonLd";
+import { languageName } from "@/lib/format";
 import { buildMetadata } from "@/lib/seo";
 import { breadcrumbSchema, webPageSchema } from "@/lib/schema";
 
@@ -50,18 +51,6 @@ export async function generateMetadata({ params }: PageProps): Promise<Metadata>
       "PS5 emulator Korean",
     ],
   });
-}
-
-/** A language's name in the reader's language, e.g. "Japanese" or "japonés". */
-function displayName(reader: Locale, language: Locale): string {
-  try {
-    const names = new Intl.DisplayNames([localeMeta[reader].htmlLang], {
-      type: "language",
-    });
-    return names.of(localeMeta[language].htmlLang) ?? localeMeta[language].englishName;
-  } catch {
-    return localeMeta[language].englishName;
-  }
 }
 
 export default async function LanguagesPage({ params }: PageProps) {
@@ -182,7 +171,7 @@ export default async function LanguagesPage({ params }: PageProps) {
                       </span>
                     </th>
                     <td className="px-5 py-3 text-ink-300">
-                      {displayName(locale, language.locale)}
+                      {languageName(meta.htmlLang, locale)}
                     </td>
                     <td className="px-5 py-3 font-mono text-xs text-ink-300">
                       {language.launcherId}

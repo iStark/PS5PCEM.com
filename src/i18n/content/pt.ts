@@ -2,6 +2,19 @@ import type { Content } from "./en";
 
 const pt: Content = {
   games: {
+    "gothic-ii-complete-classic": {
+      "status": "Introdução e menus",
+      "headline": "Gothic II inicia com Vulkan e a introdução volta a ter cores",
+      "summary": "PPSA26050 v01.000.000 · O carregador resolve todas as 1.305 importações. O Vulkan usa o shader do jogo para alinhar cor e brilho em cada pixel.",
+      "strengths": [
+        "Os dois logotipos e a abertura de um novo jogo aparecem sem a cópia reduzida no canto superior esquerdo."
+      ],
+      "limits": [
+        "O primeiro diálogo com Xardas exibe texto sobre um fundo escuro. A cena 3D não aparece e a jogabilidade ainda precisa ser verificada."
+      ],
+      "performance": "Windows · RTX 3070 Ti · 1080p · Vulkan",
+      "imageAlt": "Um grupo ao redor de uma fogueira sob uma grande rocha na abertura"
+    },
     "record-of-lodoss-war": {
       "status": "Playable · Completable",
       "headline": "O jogo chega ao labirinto com Vulkan após a correção do áudio",
@@ -706,6 +719,11 @@ const pt: Content = {
       "title": "Controle confirmado, correções gráficas e duas novas capturas",
       "summary": "As limpezas RG16F DCC e a correção de propriedade do cache preservam texturas preparadas. O mantenedor relata gráficos corrigidos após reiniciar. A introdução registra 8,87 FPS em 266 quadros durante 30 segundos; os 6,97 FPS anteriores são de outra cena. Passaram os testes GPU nativos e 64 configurações de sobrescrita. Os contadores de erros e recursos não resolvidos estão zerados nos quadros analisados; a nova verificação do local da queda está pendente. Uma captura posterior da cena ainda mostra superfícies manchadas e artefatos de cor; os gráficos não foram totalmente corrigidos.",
       "imageAlt": "Introdução espacial de ASTRO BOT com planeta e asteroides após as correções gráficas"
+    },
+    "gothic-ii-vulkan-20261215": {
+      "title": "Gothic II inicia com Vulkan e a introdução volta a ter cores",
+      "summary": "Os dois logotipos e a abertura de um novo jogo aparecem sem a cópia reduzida no canto superior esquerdo. O primeiro diálogo com Xardas exibe texto sobre um fundo escuro. A cena 3D não aparece e a jogabilidade ainda precisa ser verificada.",
+      "imageAlt": "Um grupo ao redor de uma fogueira sob uma grande rocha na abertura"
     },
     "record-of-lodoss-war-vulkan-20261213": {
       "title": "O jogo chega ao labirinto com Vulkan após a correção do áudio",
